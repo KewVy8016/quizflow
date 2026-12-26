@@ -46,7 +46,7 @@
     ]
   },
   {
-    "text": "What is a common use of a two-dimensional NumPy array in the slides?",
+    "text": "What is a common use of a two-dimensional NumPy array?",
     "info": "2D Array ใช้แทนข้อมูลที่มีหลายแถวและหลายคุณลักษณะ (Features) เช่น การวิเคราะห์พฤติกรรมการซื้อสินค้าของลูกค้า",
     "difficulty": "easy",
     "answers": [
@@ -138,7 +138,7 @@
     ]
   },
   {
-    "text": "Which statement best describes pandas in the slides?",
+    "text": "What type of data is pandas primarily designed to work with?",
     "info": "Pandas เป็นโมดูลสำหรับทำงานกับ Tabular Data หรือข้อมูลที่จัดเก็บเป็นแถวและคอลัมน์ เช่น Spreadsheet และ Database Table",
     "difficulty": "easy",
     "answers": [
@@ -553,7 +553,7 @@
   },
   {
     "text": "Which statement correctly describes the axis argument when deleting rows or columns with np.delete()?",
-    "info": "np.delete() ใช้ axis=0 เมื่อต้องการลบแถว และใช้ axis=1 เมื่อต้องการลบคอลัมน์ตามตัวอย่างในสไลด์",
+    "info": "np.delete() ใช้ axis=0 เมื่อต้องการลบแถว และใช้ axis=1 เมื่อต้องการลบคอลัมน์",
     "difficulty": "medium",
     "answers": [
       {
@@ -621,7 +621,7 @@
     ]
   },
   {
-    "text": "A DataFrame must be sorted by 'Car Make' in ascending order and then by 'Price' in descending order. Which call matches the slide example?",
+    "text": "A DataFrame must be sorted by 'Car Make' in ascending order and then by 'Price' in descending order. Which call performs this sorting?",
     "info": "การเรียงหลายคอลัมน์ใช้ List ของชื่อคอลัมน์ และกำหนด ascending เป็น List ที่สอดคล้องกัน เช่น [True, False] คือเรียง Car Make จากน้อยไปมาก และ Price จากมากไปน้อยภายในลำดับดังกล่าว",
     "difficulty": "medium",
     "answers": [
@@ -806,7 +806,7 @@
   },
   {
     "text": "Which set contains the summary-statistic methods demonstrated for a pandas Series?",
-    "info": "สไลด์แสดงเมธอดสถิติพื้นฐานของ Pandas ได้แก่ mean() สำหรับค่าเฉลี่ย, median() สำหรับมัธยฐาน, max() สำหรับค่าสูงสุด และ min() สำหรับค่าต่ำสุด",
+    "info": "เมธอดสถิติพื้นฐานของ Pandas ได้แก่ mean() สำหรับค่าเฉลี่ย, median() สำหรับมัธยฐาน, max() สำหรับค่าสูงสุด และ min() สำหรับค่าต่ำสุด",
     "difficulty": "medium",
     "answers": [
       {
@@ -989,7 +989,7 @@
     ]
   },
   {
-    "text": "A one-dimensional array contains one new value for each of 683788 existing rows. Before concatenating it as a new column with axis=1, why does the slide reshape it to (683788, 1)?",
+    "text": "A one-dimensional array contains one new value for each of 683788 existing rows. Why must it be reshaped to (683788, 1) before concatenating it as a new column with axis=1?",
     "info": "การ reshape เป็น (683788, 1) ทำให้ข้อมูลใหม่อยู่ในรูปแบบ 2 มิติที่มี 1 คอลัมน์และจำนวนแถวเท่ากับ Array เดิม จึงสามารถ concatenate ตาม axis=1 ได้",
     "difficulty": "hard",
     "answers": [
@@ -1081,7 +1081,7 @@
     ]
   },
   {
-    "text": "A DataFrame stores prices as strings such as '1,012,000'. Before calculating numeric summary statistics or sorting by price, which preparation is demonstrated in the slides?",
+    "text": "A DataFrame stores prices as strings such as '1,012,000'. What should be done before calculating numeric summary statistics or sorting by price?",
     "info": "ค่าราคาในไฟล์มีเครื่องหมายจุลภาคและถูกอ่านเป็นข้อความ จึงต้องใช้ str.replace(',', '') เพื่อลบเครื่องหมายคั่นหลักพัน แล้วใช้ astype(int) แปลงเป็นตัวเลขก่อนคำนวณหรือเรียงลำดับ",
     "difficulty": "hard",
     "answers": [
@@ -1104,7 +1104,7 @@
     ]
   },
   {
-    "text": "A DataFrame must keep rows where the car make is 'Audi' and the price is greater than 120,000. Which expression matches the filtering approach shown in the slides?",
+    "text": "A DataFrame should retain rows where the car make is 'Audi' and the price is greater than 120,000. Which expression applies both conditions?",
     "info": "ต้องใช้ & เพื่อให้ทั้งสองเงื่อนไขเป็นจริงพร้อมกัน และควรใส่วงเล็บแยกแต่ละเงื่อนไข ได้แก่ Car Make เท่ากับ Audi และ Price มากกว่า 120,000",
     "difficulty": "hard",
     "answers": [
