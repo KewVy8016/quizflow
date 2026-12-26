@@ -1,0 +1,1152 @@
+[
+  {
+    "text": "What is NumPy primarily used for in Python?",
+    "info": "NumPy เป็นไลบรารีหลักสำหรับงาน Scientific Computing ใน Python โดยเฉพาะการจัดการและคำนวณข้อมูลเชิงตัวเลขผ่าน Array",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Scientific computing and working with numerical arrays.",
+        "correct": true
+      },
+      {
+        "text": "Designing web page layouts and styling components.",
+        "correct": false
+      },
+      {
+        "text": "Managing relational database permissions.",
+        "correct": false
+      },
+      {
+        "text": "Creating user authentication for web applications.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which is an example of a suitable use for a one-dimensional NumPy array?",
+    "info": "1D Array เหมาะกับข้อมูลที่เรียงเป็นลำดับเดียว เช่น Time Series ของราคาหุ้น อุณหภูมิ หรือจำนวนผู้ใช้รายวัน",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Representing a table with several rows and several feature columns.",
+        "correct": false
+      },
+      {
+        "text": "Storing a time series such as daily temperatures or stock prices.",
+        "correct": true
+      },
+      {
+        "text": "Representing a database schema with relationships between tables.",
+        "correct": false
+      },
+      {
+        "text": "Storing a collection of images as separate files.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is a common use of a two-dimensional NumPy array in the slides?",
+    "info": "2D Array ใช้แทนข้อมูลที่มีหลายแถวและหลายคุณลักษณะ (Features) เช่น การวิเคราะห์พฤติกรรมการซื้อสินค้าของลูกค้า",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Storing a single sequence of daily measurements only.",
+        "correct": false
+      },
+      {
+        "text": "Representing one scalar value.",
+        "correct": false
+      },
+      {
+        "text": "Analyzing data with multiple features, such as customer purchasing behavior.",
+        "correct": true
+      },
+      {
+        "text": "Replacing the need for all database tables.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does np.zeros() create?",
+    "info": "np.zeros() สร้าง Array ตาม Shape และ Data Type ที่กำหนด โดยสมาชิกทุกตำแหน่งเริ่มต้นเป็น 0",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "An array filled with random integers.",
+        "correct": false
+      },
+      {
+        "text": "An array containing values from a specified range.",
+        "correct": false
+      },
+      {
+        "text": "An array made by joining existing arrays.",
+        "correct": false
+      },
+      {
+        "text": "A new array of a specified shape and type filled with zeros.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What range of values can np.random.random() generate?",
+    "info": "np.random.random() สุ่มค่า Float ในช่วง [0.0, 1.0) หมายถึงมีโอกาสได้ 0.0 แต่ไม่รวม 1.0",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Random floating-point values from 0.0 inclusive to 1.0 exclusive.",
+        "correct": true
+      },
+      {
+        "text": "Random integers from 0 through 100 inclusive.",
+        "correct": false
+      },
+      {
+        "text": "Only negative floating-point values.",
+        "correct": false
+      },
+      {
+        "text": "Values from 1.0 inclusive to 2.0 exclusive.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes np.arange()?",
+    "info": "np.arange() ใช้สร้าง Array ของตัวเลขที่มีระยะห่างสม่ำเสมอภายในช่วงที่กำหนด เช่น np.arange(4) ได้ [0, 1, 2, 3]",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "It sorts all values in an array by column.",
+        "correct": false
+      },
+      {
+        "text": "It creates regularly spaced numerical values within a specified range.",
+        "correct": true
+      },
+      {
+        "text": "It deletes rows and columns from an array.",
+        "correct": false
+      },
+      {
+        "text": "It calculates the average of an array.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes pandas in the slides?",
+    "info": "Pandas เป็นโมดูลสำหรับทำงานกับ Tabular Data หรือข้อมูลที่จัดเก็บเป็นแถวและคอลัมน์ เช่น Spreadsheet และ Database Table",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "A library used only for generating random numbers.",
+        "correct": false
+      },
+      {
+        "text": "A library for training neural networks directly.",
+        "correct": false
+      },
+      {
+        "text": "A module for working with tabular data arranged in rows and columns.",
+        "correct": true
+      },
+      {
+        "text": "A replacement for the Python programming language.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does the DataFrame head() method return?",
+    "info": "head() ใช้แสดงข้อมูลแถวแรก ๆ ของ DataFrame เพื่อดูตัวอย่างข้อมูลเบื้องต้น",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "The last few rows of a DataFrame.",
+        "correct": false
+      },
+      {
+        "text": "The names of all columns.",
+        "correct": false
+      },
+      {
+        "text": "Summary statistics for numeric columns.",
+        "correct": false
+      },
+      {
+        "text": "The first few rows of a DataFrame.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which DataFrame method displays information about each column, including non-null counts and data types?",
+    "info": "info() แสดงรายละเอียดของแต่ละคอลัมน์ เช่น จำนวนค่าที่ไม่เป็น Null (Non-Null Count) และชนิดข้อมูล (Dtype)",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "info()",
+        "correct": true
+      },
+      {
+        "text": "shape",
+        "correct": false
+      },
+      {
+        "text": "head()",
+        "correct": false
+      },
+      {
+        "text": "sort_values()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does the shape attribute of a DataFrame return?",
+    "info": "shape คืนค่าเป็น Tuple ในรูปแบบ (จำนวนแถว, จำนวนคอลัมน์) เช่น (1007, 8) หมายถึงมี 1007 แถว และ 8 คอลัมน์",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "The values of the first row.",
+        "correct": false
+      },
+      {
+        "text": "A tuple containing the number of rows and columns.",
+        "correct": true
+      },
+      {
+        "text": "The data type of every individual cell.",
+        "correct": false
+      },
+      {
+        "text": "The minimum and maximum values of each column.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "After creating a NumPy array from a Python list, what is the resulting object type?",
+    "info": "เมื่อใช้ np.array() แปลง Python List จะได้วัตถุชนิด NumPy ndarray หรือ N-dimensional array",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A pandas Series",
+        "correct": false
+      },
+      {
+        "text": "A Python tuple",
+        "correct": false
+      },
+      {
+        "text": "A NumPy ndarray",
+        "correct": true
+      },
+      {
+        "text": "A dictionary",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly pairs the NumPy functions used to save an array to a CSV file and load values from a text file?",
+    "info": "np.savetxt() ใช้บันทึก Array ลงไฟล์ข้อความหรือ CSV ส่วน np.loadtxt() ใช้อ่านค่าจากไฟล์ข้อความกลับมาเป็น Array",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "np.savetxt() saves an array; np.loadtxt() loads values from a text file.",
+        "correct": true
+      },
+      {
+        "text": "np.loadtxt() saves an array; np.savetxt() loads values from a text file.",
+        "correct": false
+      },
+      {
+        "text": "np.stack() saves an array; np.arange() loads values from a text file.",
+        "correct": false
+      },
+      {
+        "text": "np.zeros() saves an array; np.random.random() loads values from a text file.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does reshape((2, 4)) do to an array containing eight elements?",
+    "info": "reshape((2, 4)) เปลี่ยนรูปร่าง Array ให้มี 2 แถวและ 4 คอลัมน์ โดยจำนวนสมาชิกเดิมต้องเท่ากับจำนวนตำแหน่งใหม่ คือ 8",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It sorts the elements into ascending order.",
+        "correct": false
+      },
+      {
+        "text": "It changes the array into two dimensions with two rows and four columns.",
+        "correct": true
+      },
+      {
+        "text": "It removes the last four elements.",
+        "correct": false
+      },
+      {
+        "text": "It converts every element into a string.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the effect of applying transpose() to a two-dimensional array?",
+    "info": "transpose() สลับแกนของ Array 2 มิติ ทำให้แถวกลายเป็นคอลัมน์และคอลัมน์กลายเป็นแถว",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It removes every row containing zero.",
+        "correct": false
+      },
+      {
+        "text": "It sorts each row independently.",
+        "correct": false
+      },
+      {
+        "text": "It converts the array into a one-dimensional list.",
+        "correct": false
+      },
+      {
+        "text": "It swaps the row and column dimensions.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Given a = np.arange(1, 26).reshape(5, 5), which expression accesses the value 13?",
+    "info": "Array เริ่มนับ Index จาก 0 ดังนั้น a[2, 2] คือแถวที่ 3 และคอลัมน์ที่ 3 ซึ่งมีค่า 13",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "a[2, 2]",
+        "correct": true
+      },
+      {
+        "text": "a[1, 2]",
+        "correct": false
+      },
+      {
+        "text": "a[2, 3]",
+        "correct": false
+      },
+      {
+        "text": "a[3, 2]",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Given a = np.array([1, 2, 4, 6, 8, 10, 12]), what does a[2:5] return?",
+    "info": "Slicing แบบ a[2:5] เริ่มจาก Index 2 และหยุดก่อน Index 5 จึงเลือก Index 2, 3 และ 4 ได้ค่า [4, 6, 8]",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "[1, 2, 4, 6, 8]",
+        "correct": false
+      },
+      {
+        "text": "[2, 4, 6, 8]",
+        "correct": false
+      },
+      {
+        "text": "[4, 6, 8, 10]",
+        "correct": false
+      },
+      {
+        "text": "[4, 6, 8]",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "In a NumPy slice such as a[50:101:2, 4], what does the step value 2 specify?",
+    "info": "ค่า Step = 2 หมายถึงข้ามทีละหนึ่ง Index และเลือกทุก ๆ สองแถวภายในช่วงที่ระบุ เช่น Index 50, 52, 54 ต่อไป",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Select every second row within the specified row range.",
+        "correct": true
+      },
+      {
+        "text": "Select two columns starting from column index 4.",
+        "correct": false
+      },
+      {
+        "text": "Skip the first two columns of the array.",
+        "correct": false
+      },
+      {
+        "text": "Select only rows whose values equal 2.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "When sorting a two-dimensional array with np.sort(a, axis=0), how are values sorted?",
+    "info": "axis=0 ทำงานตามแนวแกนแถวหรือแนวตั้ง โดยจัดเรียงค่าภายในแต่ละคอลัมน์จากบนลงล่าง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "All values are flattened and sorted as one sequence.",
+        "correct": false
+      },
+      {
+        "text": "Values are sorted down each column.",
+        "correct": true
+      },
+      {
+        "text": "Values are sorted across each row.",
+        "correct": false
+      },
+      {
+        "text": "Only the first row is sorted.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "When sorting a two-dimensional array with np.sort(a, axis=1), how are values sorted?",
+    "info": "axis=1 ทำงานตามแนวคอลัมน์หรือแนวนอน โดยจัดเรียงค่าภายในแต่ละแถวจากซ้ายไปขวา",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Values are sorted down each column.",
+        "correct": false
+      },
+      {
+        "text": "Only the first column is sorted.",
+        "correct": false
+      },
+      {
+        "text": "Values are sorted across each row.",
+        "correct": true
+      },
+      {
+        "text": "The rows are deleted and recreated.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main purpose of filtering a NumPy array with a Boolean mask?",
+    "info": "Boolean Mask ใช้เงื่อนไขตรวจสอบสมาชิกใน Array แล้วเลือกเฉพาะข้อมูลที่มีค่า True ตามเงื่อนไขที่กำหนด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To change the array into a DataFrame.",
+        "correct": false
+      },
+      {
+        "text": "To reorder all columns alphabetically.",
+        "correct": false
+      },
+      {
+        "text": "To add a new row to the array.",
+        "correct": false
+      },
+      {
+        "text": "To select elements or rows that satisfy a specified condition.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What does np.where(condition) return when used to find matching positions in an array?",
+    "info": "np.where(condition) ใช้ค้นหาตำแหน่ง Index ของสมาชิกที่ผ่านเงื่อนไข โดยสามารถนำ Index ที่ได้ไปเลือกข้อมูลจากคอลัมน์อื่นต่อได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The indices where the condition is True.",
+        "correct": true
+      },
+      {
+        "text": "The sorted values of the entire array.",
+        "correct": false
+      },
+      {
+        "text": "The number of columns in the array.",
+        "correct": false
+      },
+      {
+        "text": "A new array filled with zeros.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "In the tree census example, what is the purpose of np.isin(values, allowed_values)?",
+    "info": "np.isin() ตรวจสอบว่าสมาชิกแต่ละค่าอยู่ในชุดค่าที่กำหนดหรือไม่ ผลลัพธ์เป็น Boolean Array ซึ่งนำไปใช้กรองข้อมูลได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To calculate the average of the values.",
+        "correct": false
+      },
+      {
+        "text": "To test whether each value belongs to a specified set of allowed values.",
+        "correct": true
+      },
+      {
+        "text": "To transpose the input array.",
+        "correct": false
+      },
+      {
+        "text": "To delete duplicate rows automatically.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "When adding new rows to an existing NumPy array with np.concatenate(), which axis is used?",
+    "info": "การเพิ่มแถวด้วย np.concatenate() ใช้ axis=0 เพราะเป็นการต่อข้อมูลตามแนวแถว หรือเพิ่มจำนวนแถวของ Array",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "axis=1",
+        "correct": false
+      },
+      {
+        "text": "axis=2",
+        "correct": false
+      },
+      {
+        "text": "axis=0",
+        "correct": true
+      },
+      {
+        "text": "axis=-2 only",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "When adding a new column to a two-dimensional NumPy array using np.concatenate(), which axis is used?",
+    "info": "การเพิ่มคอลัมน์ด้วย np.concatenate() ใช้ axis=1 เพราะเป็นการต่อข้อมูลตามแนวคอลัมน์ โดยข้อมูลคอลัมน์ใหม่ต้องมีจำนวนแถวสอดคล้องกัน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "axis=0",
+        "correct": false
+      },
+      {
+        "text": "axis=2",
+        "correct": false
+      },
+      {
+        "text": "axis=-1 only",
+        "correct": false
+      },
+      {
+        "text": "axis=1",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly describes the axis argument when deleting rows or columns with np.delete()?",
+    "info": "np.delete() ใช้ axis=0 เมื่อต้องการลบแถว และใช้ axis=1 เมื่อต้องการลบคอลัมน์ตามตัวอย่างในสไลด์",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "axis=0 deletes a row, while axis=1 deletes a column.",
+        "correct": true
+      },
+      {
+        "text": "axis=0 deletes a column, while axis=1 deletes a row.",
+        "correct": false
+      },
+      {
+        "text": "Both axis=0 and axis=1 always delete a complete array.",
+        "correct": false
+      },
+      {
+        "text": "axis=0 sorts rows, while axis=1 sorts columns.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement describes the purpose of pd.read_csv(file_path)?",
+    "info": "pd.read_csv(file_path) ใช้อ่านไฟล์ CSV จากตำแหน่งที่กำหนด แล้วสร้างข้อมูลในรูปแบบ Pandas DataFrame",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It sorts a DataFrame by every column.",
+        "correct": false
+      },
+      {
+        "text": "It reads a CSV file into a pandas DataFrame.",
+        "correct": true
+      },
+      {
+        "text": "It exports a DataFrame to a CSV file.",
+        "correct": false
+      },
+      {
+        "text": "It calculates summary statistics from a DataFrame.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which method provides summary statistics such as count, mean, standard deviation, minimum, quartiles, and maximum?",
+    "info": "describe() คำนวณค่าสถิติสรุปของคอลัมน์ เช่น Count, Mean, Std, Min, Quartiles และ Max",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "head()",
+        "correct": false
+      },
+      {
+        "text": "info()",
+        "correct": false
+      },
+      {
+        "text": "describe()",
+        "correct": true
+      },
+      {
+        "text": "sort_values()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A DataFrame must be sorted by 'Car Make' in ascending order and then by 'Price' in descending order. Which call matches the slide example?",
+    "info": "การเรียงหลายคอลัมน์ใช้ List ของชื่อคอลัมน์ และกำหนด ascending เป็น List ที่สอดคล้องกัน เช่น [True, False] คือเรียง Car Make จากน้อยไปมาก และ Price จากมากไปน้อยภายในลำดับดังกล่าว",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "df.sort_values(['Car Make', 'Price'], ascending=[True, False])",
+        "correct": true
+      },
+      {
+        "text": "df.sort_values(['Car Make', 'Price'], ascending=[False, True])",
+        "correct": false
+      },
+      {
+        "text": "df.sort_values('Car Make', ascending=False).sort_values('Price', ascending=True)",
+        "correct": false
+      },
+      {
+        "text": "df.sort_values(['Car Make', 'Price'], axis=[0, 1])",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "How can sort_values() arrange rows from the highest price to the lowest price?",
+    "info": "การเรียงจากราคาสูงไปต่ำใช้ ascending=False ซึ่งเป็นการเรียงลำดับแบบ Descending",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "sort_values('Price', axis=1)",
+        "correct": false
+      },
+      {
+        "text": "sort_values('Price', reverse=True)",
+        "correct": false
+      },
+      {
+        "text": "sort_values('Price', order='descending')",
+        "correct": false
+      },
+      {
+        "text": "sort_values('Price', ascending=False)",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which expression selects only the 'Car Make' and 'Price (in USD)' columns from a DataFrame?",
+    "info": "การเลือกหลายคอลัมน์ใน Pandas ใช้รายชื่อคอลัมน์เป็น List ภายในวงเล็บเหลี่ยมสองชั้น เช่น df[['Car Make', 'Price (in USD)']]",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "df[['Car Make', 'Price (in USD)']]",
+        "correct": true
+      },
+      {
+        "text": "df['Car Make', 'Price (in USD)']",
+        "correct": false
+      },
+      {
+        "text": "df[('Car Make' and 'Price (in USD)')]",
+        "correct": false
+      },
+      {
+        "text": "df.select_rows('Car Make', 'Price (in USD)')",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which expression selects rows where the car price is greater than 3,000,000?",
+    "info": "การเลือกแถวตามเงื่อนไขใช้ Boolean Filtering เช่น df[df['Price (in USD)'] > 3000000] เพื่อเลือกเฉพาะแถวที่ราคามากกว่า 3,000,000",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "df['Price (in USD)'] = 3000000",
+        "correct": false
+      },
+      {
+        "text": "df[df['Price (in USD)'] > 3000000]",
+        "correct": true
+      },
+      {
+        "text": "df[df['Price (in USD)'] < 3000000]",
+        "correct": false
+      },
+      {
+        "text": "df.sort_values('Price (in USD)')",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which operator combines two conditions when both conditions must be True in a pandas row filter?",
+    "info": "การใช้ & คือ AND สำหรับรวมเงื่อนไขที่ต้องเป็นจริงทั้งสองข้อ เช่น ราคาเกินค่าที่กำหนดและยี่ห้อเป็น Audi โดยควรใส่วงเล็บแยกแต่ละเงื่อนไข",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The bitwise OR operator |",
+        "correct": false
+      },
+      {
+        "text": "The assignment operator =",
+        "correct": false
+      },
+      {
+        "text": "The bitwise AND operator &",
+        "correct": true
+      },
+      {
+        "text": "The membership operator in",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which operator combines conditions when either condition may be True in a pandas row filter?",
+    "info": "การใช้ | คือ OR สำหรับเลือกแถวที่ผ่านเงื่อนไขอย่างน้อยหนึ่งข้อ เช่น Car Make เป็น Audi หรือ BMW",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The bitwise AND operator &",
+        "correct": false
+      },
+      {
+        "text": "The equality operator ==",
+        "correct": false
+      },
+      {
+        "text": "The assignment operator =",
+        "correct": false
+      },
+      {
+        "text": "The bitwise OR operator |",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What does the pandas Series method isin() help accomplish?",
+    "info": "isin() ตรวจสอบว่าค่าของแต่ละแถวตรงกับสมาชิกใน List ที่กำหนดหรือไม่ เหมาะกับการกรองหลายหมวดหมู่ เช่น Audi, BMW, Ford และ Porsche",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It filters values that match any member of a specified list or set.",
+        "correct": true
+      },
+      {
+        "text": "It calculates a cumulative maximum.",
+        "correct": false
+      },
+      {
+        "text": "It changes a DataFrame into a NumPy matrix.",
+        "correct": false
+      },
+      {
+        "text": "It sorts values in descending order.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly describes adding a calculated column to a DataFrame?",
+    "info": "สามารถสร้างคอลัมน์ใหม่ด้วยการกำหนดค่าให้ชื่อคอลัมน์ เช่น คำนวณ Interest จาก Price แล้วสร้าง Total Price จาก Price บวก Interest",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A new column can only be created by importing another CSV file.",
+        "correct": false
+      },
+      {
+        "text": "A new column can be assigned using a calculation based on existing columns.",
+        "correct": true
+      },
+      {
+        "text": "A new column is created automatically by calling head().",
+        "correct": false
+      },
+      {
+        "text": "A new column can only contain string values.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which set contains the summary-statistic methods demonstrated for a pandas Series?",
+    "info": "สไลด์แสดงเมธอดสถิติพื้นฐานของ Pandas ได้แก่ mean() สำหรับค่าเฉลี่ย, median() สำหรับมัธยฐาน, max() สำหรับค่าสูงสุด และ min() สำหรับค่าต่ำสุด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "head(), info(), shape(), and values()",
+        "correct": false
+      },
+      {
+        "text": "stack(), transpose(), reshape(), and delete()",
+        "correct": false
+      },
+      {
+        "text": "mean(), median(), max(), and min()",
+        "correct": true
+      },
+      {
+        "text": "where(), isin(), sort_values(), and read_csv()",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the purpose of the pandas agg() method?",
+    "info": "agg() ใช้ประยุกต์ฟังก์ชัน Aggregation หนึ่งฟังก์ชันหรือหลายฟังก์ชันกับคอลัมน์หนึ่งหรือหลายคอลัมน์ เช่น min, max, median หรือ mean",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To add new rows to a DataFrame.",
+        "correct": false
+      },
+      {
+        "text": "To select only the first few rows.",
+        "correct": false
+      },
+      {
+        "text": "To return the names of the DataFrame columns.",
+        "correct": false
+      },
+      {
+        "text": "To apply one or more aggregation functions to one or more columns.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which pair of expressions correctly selects the third row and the third column of a two-dimensional array?",
+    "info": "การเลือกแถวที่ 3 ใช้ a[2, :] ส่วนการเลือกคอลัมน์ที่ 3 ใช้ a[:, 2] เนื่องจาก Index เริ่มนับจาก 0 และเครื่องหมาย : หมายถึงเลือกทั้งหมดในแกนนั้น",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Row: a[2, :]; Column: a[:, 2]",
+        "correct": true
+      },
+      {
+        "text": "Row: a[:, 2]; Column: a[2, :]",
+        "correct": false
+      },
+      {
+        "text": "Row: a[3, :]; Column: a[:, 3]",
+        "correct": false
+      },
+      {
+        "text": "Row: a[2, 2]; Column: a[2, 2]",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly describes the DataFrame attributes values, columns, and index?",
+    "info": "values ใช้เข้าถึงค่าข้อมูลในตาราง, columns ใช้ดูชื่อคอลัมน์ และ index ใช้ดู Index ของแถว",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "values returns column names; columns returns row labels; index returns cell values.",
+        "correct": false
+      },
+      {
+        "text": "values returns the table values; columns returns column labels; index returns row labels.",
+        "correct": true
+      },
+      {
+        "text": "values returns summary statistics; columns returns data types; index returns missing-value counts.",
+        "correct": false
+      },
+      {
+        "text": "values returns the number of rows; columns returns the number of columns; index sorts the rows.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does np.stack() do?",
+    "info": "np.stack() ใช้รวมลำดับของ Array เข้าด้วยกันตามแกนใหม่ (New Axis) ซึ่งแตกต่างจากการต่อข้อมูลตามแกนเดิม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It sorts a sequence of arrays along the last axis.",
+        "correct": false
+      },
+      {
+        "text": "It deletes a selected axis from an array.",
+        "correct": false
+      },
+      {
+        "text": "It joins a sequence of arrays along a new axis.",
+        "correct": true
+      },
+      {
+        "text": "It converts every array element into a floating-point value.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Given a = np.arange(1, 82).reshape(9, 9), what shape does a[3:6, 2:4] have?",
+    "info": "ช่วงแถว 3:6 เลือก 3 แถว คือ Index 3, 4, 5 ส่วนคอลัมน์ 2:4 เลือก 2 คอลัมน์ คือ Index 2, 3 ผลลัพธ์จึงมี Shape เป็น (3, 2)",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "(3, 2)",
+        "correct": true
+      },
+      {
+        "text": "(2, 3)",
+        "correct": false
+      },
+      {
+        "text": "(3, 4)",
+        "correct": false
+      },
+      {
+        "text": "(6, 2)",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team finds row indices with np.where(tree_census[:, 4] > 200)[0], then uses those indices to select values from column 27. What does this workflow produce?",
+    "info": "np.where(tree_census[:, 4] > 200)[0] คืน Index ของแถวที่คอลัมน์ 4 มากกว่า 200 จากนั้นใช้ Index เหล่านั้นเลือกค่าจากคอลัมน์ 27 ได้ข้อมูลของแถวเดียวกัน",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "The indices of every column whose name contains 200.",
+        "correct": false
+      },
+      {
+        "text": "The sum of all values in column 27.",
+        "correct": false
+      },
+      {
+        "text": "All rows where column 27 is greater than 200.",
+        "correct": false
+      },
+      {
+        "text": "Values from column 27 for rows whose column 4 value is greater than 200.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "An existing NumPy array has shape (683788, 42), and a new row array has shape (1, 42). What is the shape after concatenating them with axis=0?",
+    "info": "เมื่อใช้ np.concatenate((existing, new_row), axis=0) จะเพิ่มจำนวนแถวจาก 683788 เป็น 683789 โดยจำนวนคอลัมน์ยังคงเป็น 42",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "(683788, 43)",
+        "correct": false
+      },
+      {
+        "text": "(683789, 42)",
+        "correct": true
+      },
+      {
+        "text": "(683789, 43)",
+        "correct": false
+      },
+      {
+        "text": "(1, 683830)",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A one-dimensional array contains one new value for each of 683788 existing rows. Before concatenating it as a new column with axis=1, why does the slide reshape it to (683788, 1)?",
+    "info": "การ reshape เป็น (683788, 1) ทำให้ข้อมูลใหม่อยู่ในรูปแบบ 2 มิติที่มี 1 คอลัมน์และจำนวนแถวเท่ากับ Array เดิม จึงสามารถ concatenate ตาม axis=1 ได้",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "To make the new data a two-dimensional column with a row count matching the existing array.",
+        "correct": true
+      },
+      {
+        "text": "To sort the new values before concatenation.",
+        "correct": false
+      },
+      {
+        "text": "To remove the final value from the one-dimensional array.",
+        "correct": false
+      },
+      {
+        "text": "To convert the array into a string column.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A monthly_sales array has 12 rows and 3 columns, representing 12 months and 3 industries. What does monthly_sales.sum(axis=0, keepdims=True) produce?",
+    "info": "axis=0 รวมค่าตามแนวแถวของแต่ละคอลัมน์ จึงได้ยอดรวมของแต่ละอุตสาหกรรมตลอด 12 เดือน และ keepdims=True รักษามิติไว้เป็น Shape (1, 3)",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Twelve monthly totals, each containing the sum of all three industries.",
+        "correct": false
+      },
+      {
+        "text": "A 12-by-3 array in which every element is the original value.",
+        "correct": false
+      },
+      {
+        "text": "A 1-by-3 array containing the total sales for each industry across all 12 months.",
+        "correct": true
+      },
+      {
+        "text": "A 3-by-12 array containing the original data transposed.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A NumPy array monthly_sales contains monthly revenue. The code tax_collected = monthly_sales * 0.025 is executed. What does the result represent?",
+    "info": "การคูณ Array ด้วย 0.025 เป็น Vectorized Operation ที่คำนวณภาษี 2.5% ให้ทุกสมาชิกใน Array โดยไม่ต้องวนลูปทีละค่า",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "The original revenue after subtracting 2.5 percent.",
+        "correct": false
+      },
+      {
+        "text": "The tax amount equal to 2.5 percent of each revenue value.",
+        "correct": true
+      },
+      {
+        "text": "The average revenue for each month.",
+        "correct": false
+      },
+      {
+        "text": "The cumulative maximum revenue.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A monthly_sales array has shape (12, 3). A monthly_growth_2D array has shape (12, 1). What is the shape of monthly_growth_2D * monthly_sales when broadcasting is applied?",
+    "info": "Broadcasting ขยายค่าจาก Array Shape (12, 1) ให้ทำงานร่วมกับ (12, 3) ได้ โดยนำอัตราการเติบโตของแต่ละเดือนคูณกับทั้ง 3 คอลัมน์ ผลลัพธ์จึงมี Shape (12, 3)",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "(12, 1)",
+        "correct": false
+      },
+      {
+        "text": "(1, 3)",
+        "correct": false
+      },
+      {
+        "text": "(3, 12)",
+        "correct": false
+      },
+      {
+        "text": "(12, 3)",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A DataFrame stores prices as strings such as '1,012,000'. Before calculating numeric summary statistics or sorting by price, which preparation is demonstrated in the slides?",
+    "info": "ค่าราคาในไฟล์มีเครื่องหมายจุลภาคและถูกอ่านเป็นข้อความ จึงต้องใช้ str.replace(',', '') เพื่อลบเครื่องหมายคั่นหลักพัน แล้วใช้ astype(int) แปลงเป็นตัวเลขก่อนคำนวณหรือเรียงลำดับ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Remove the commas with str.replace(',', '') and convert the values using astype(int).",
+        "correct": true
+      },
+      {
+        "text": "Apply head() and then convert the DataFrame to a NumPy array.",
+        "correct": false
+      },
+      {
+        "text": "Use sort_values() before changing the string values.",
+        "correct": false
+      },
+      {
+        "text": "Use cumsum() to remove punctuation from each price.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A DataFrame must keep rows where the car make is 'Audi' and the price is greater than 120,000. Which expression matches the filtering approach shown in the slides?",
+    "info": "ต้องใช้ & เพื่อให้ทั้งสองเงื่อนไขเป็นจริงพร้อมกัน และควรใส่วงเล็บแยกแต่ละเงื่อนไข ได้แก่ Car Make เท่ากับ Audi และ Price มากกว่า 120,000",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "df[(df['Car Make'] == 'Audi') | (df['Price (in USD)'] > 120000)]",
+        "correct": false
+      },
+      {
+        "text": "df[df['Car Make'] == 'Audi' and df['Price (in USD)'] > 120000]",
+        "correct": false
+      },
+      {
+        "text": "df[(df['Car Make'] == 'Audi') & (df['Price (in USD)'] > 120000)]",
+        "correct": true
+      },
+      {
+        "text": "df[df['Car Make'].isin('Audi', df['Price (in USD)'] > 120000)]",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A DataFrame is sorted by Year before calculating two new columns: one with cumsum() and one with cummax(). Which interpretation is correct?",
+    "info": "cumsum() คำนวณผลรวมสะสมตามลำดับแถว ส่วน cummax() เก็บค่าสูงสุดสะสมที่พบมาจนถึงแถวนั้น การเรียงตาม Year ก่อนช่วยให้ค่าที่สะสมสอดคล้องกับลำดับเวลา",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "cumsum() returns the running total, while cummax() returns the highest value encountered so far.",
+        "correct": true
+      },
+      {
+        "text": "cumsum() returns the running maximum, while cummax() returns the running total.",
+        "correct": false
+      },
+      {
+        "text": "Both methods return the same final maximum value for every row.",
+        "correct": false
+      },
+      {
+        "text": "Both methods sort the DataFrame by Year.",
+        "correct": false
+      }
+    ]
+  }
+]
