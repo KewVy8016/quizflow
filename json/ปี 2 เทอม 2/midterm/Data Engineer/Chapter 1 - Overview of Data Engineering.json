@@ -1,0 +1,1152 @@
+[
+  {
+    "text": "Which statement best describes the place of Data Engineering in the data ecosystem?",
+    "info": "สไลด์ระบุว่า Data Engineering เป็นส่วนหนึ่งของ Big Data Ecosystem และมีความเชื่อมโยงอย่างใกล้ชิดกับ Data Science",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "It is part of the big data ecosystem and is closely linked to data science.",
+        "correct": true
+      },
+      {
+        "text": "It is a branch of data science concerned only with statistical modeling.",
+        "correct": false
+      },
+      {
+        "text": "It is a database administration task that is separate from data science.",
+        "correct": false
+      },
+      {
+        "text": "It is a reporting activity performed after all data analysis is complete.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "In the Extract step, what does a data engineer do?",
+    "info": "Extract คือการดึงหรือ Query ข้อมูลจากแหล่งข้อมูลต้นทาง ก่อนนำไปดำเนินการในขั้นตอนถัดไป",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Store the processed data in its final destination.",
+        "correct": false
+      },
+      {
+        "text": "Query or retrieve data from a source.",
+        "correct": true
+      },
+      {
+        "text": "Apply business rules to validate the final results.",
+        "correct": false
+      },
+      {
+        "text": "Build statistical models from the available data.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main purpose of the Transform step?",
+    "info": "Transform คือการปรับเปลี่ยนข้อมูล เช่น ทำความสะอาด จัดรูปแบบ หรือแก้ไขข้อมูลให้พร้อมใช้งาน",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To establish connections to every source database.",
+        "correct": false
+      },
+      {
+        "text": "To move raw data directly into a data warehouse without changes.",
+        "correct": false
+      },
+      {
+        "text": "To modify data so that it is in a usable form.",
+        "correct": true
+      },
+      {
+        "text": "To use the data to create statistical models.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which activity represents the Load step?",
+    "info": "Load คือการนำข้อมูลที่ผ่านการประมวลผลแล้วไปจัดเก็บใน Data Repository หรือปลายทางที่กำหนด",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Querying information from a transactional database.",
+        "correct": false
+      },
+      {
+        "text": "Removing duplicate records from a staging area.",
+        "correct": false
+      },
+      {
+        "text": "Converting local dates into ISO 8601 format.",
+        "correct": false
+      },
+      {
+        "text": "Putting processed data into a data repository.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which pair of programming languages is specifically mentioned as useful for data engineering tasks?",
+    "info": "สไลด์ยกตัวอย่างภาษา SQL และ Python ว่าเป็นภาษาที่ใช้ทำงานหลายประเภทในการจัดการและดึงข้อมูล",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "SQL and Python",
+        "correct": true
+      },
+      {
+        "text": "HTML and CSS",
+        "correct": false
+      },
+      {
+        "text": "C and assembly language",
+        "correct": false
+      },
+      {
+        "text": "JavaScript and Swift",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which two data storage concepts are listed under Required Skills and Knowledge?",
+    "info": "หัวข้อ Required Skills and Knowledge ระบุให้รู้จัก Data Warehouse และ Data Lake",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Operational database and source code repository",
+        "correct": false
+      },
+      {
+        "text": "Data Warehouse and Data Lake",
+        "correct": true
+      },
+      {
+        "text": "Cache memory and CPU registers",
+        "correct": false
+      },
+      {
+        "text": "File system and web server",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "According to the slides, what is the primary relationship between data engineers and data scientists?",
+    "info": "Data Engineer ทำหน้าที่เตรียมข้อมูลให้พร้อม ส่วน Data Scientist นำข้อมูลที่เตรียมแล้วไปใช้ในการวิเคราะห์",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Data engineers build statistical models, while data scientists configure servers.",
+        "correct": false
+      },
+      {
+        "text": "Both roles perform exactly the same tasks on the same stage of data processing.",
+        "correct": false
+      },
+      {
+        "text": "Data engineers prepare data, and data scientists use it for analysis.",
+        "correct": true
+      },
+      {
+        "text": "Data scientists collect raw data, and data engineers only create visualizations.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does ETL stand for?",
+    "info": "ETL ย่อมาจาก Extract, Transform, Load ซึ่งเป็นกระบวนการรวบรวม ดึง ปรับเปลี่ยน และโหลดข้อมูล",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Evaluate, Transfer, and Link",
+        "correct": false
+      },
+      {
+        "text": "Extract, Transfer, and Load",
+        "correct": false
+      },
+      {
+        "text": "Evaluate, Transform, and Locate",
+        "correct": false
+      },
+      {
+        "text": "Extract, Transform, and Load",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What does ELT stand for?",
+    "info": "ELT ย่อมาจาก Extract, Load, Transform โดยโหลดข้อมูลก่อน แล้วจึงทำการแปลงข้อมูล",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Extract, Load, Transform",
+        "correct": true
+      },
+      {
+        "text": "Evaluate, Load, Transfer",
+        "correct": false
+      },
+      {
+        "text": "Extract, Link, Transfer",
+        "correct": false
+      },
+      {
+        "text": "Encode, Load, Transform",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes a Data Pipeline?",
+    "info": "Data Pipeline ครอบคลุมเส้นทางการเคลื่อนย้ายข้อมูลจากระบบหนึ่งไปยังอีกระบบหนึ่ง และรวมกระบวนการ ETL หรือ ELT ด้วย",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "A tool used only to create charts from a completed data warehouse.",
+        "correct": false
+      },
+      {
+        "text": "The overall journey of moving data from one system to another, including ETL or ELT.",
+        "correct": true
+      },
+      {
+        "text": "A storage format used only for relational database tables.",
+        "correct": false
+      },
+      {
+        "text": "A statistical method for selecting a sample from a dataset.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "An online retailer stores transactions in databases located in several geographical regions. What should a data engineer do first to bring the records together?",
+    "info": "จากตัวอย่างร้านค้าออนไลน์ในสไลด์ ขั้นตอนแรกคือสร้างการเชื่อมต่อไปยัง Transactional Databases ทุกแห่งก่อนดึงข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Create connections to all of the transactional databases.",
+        "correct": true
+      },
+      {
+        "text": "Replace each database with a single data lake.",
+        "correct": false
+      },
+      {
+        "text": "Count the products sold in each database before retrieving the records.",
+        "correct": false
+      },
+      {
+        "text": "Build a statistical model using the records from one region.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "In the retailer example, why might a data engineer add a location field to each transaction?",
+    "info": "สไลด์ยกตัวอย่างการเพิ่ม Field เพื่อระบุ Location ของแต่ละ Transaction ทำให้ทราบว่ารายการนั้นมาจากพื้นที่ใด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To identify which data warehouse should perform the analysis.",
+        "correct": false
+      },
+      {
+        "text": "To remove the need to connect to databases in other regions.",
+        "correct": false
+      },
+      {
+        "text": "To tag the geographical location associated with each transaction.",
+        "correct": true
+      },
+      {
+        "text": "To convert every transaction into an unstructured record.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A retailer receives transaction dates in different local time formats. Which transformation is described in the slides?",
+    "info": "ตัวอย่างในสไลด์ระบุให้แปลงวันที่จากเวลาท้องถิ่นเป็นรูปแบบ ISO 8601 เพื่อให้ข้อมูลมีรูปแบบมาตรฐานเดียวกัน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Convert every date into a database-specific integer.",
+        "correct": false
+      },
+      {
+        "text": "Remove the date field before loading the records.",
+        "correct": false
+      },
+      {
+        "text": "Keep each date in its original local time format.",
+        "correct": false
+      },
+      {
+        "text": "Transform the dates from local time to ISO 8601.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which sequence most closely matches the four activities listed for the ETL process?",
+    "info": "ลำดับ ETL ในสไลด์เริ่มจากรวบรวม Raw Data จากนั้นดึงข้อมูลที่ต้องการ ทำความสะอาดและแปลงข้อมูล แล้วจึงโหลดลง Data Repository",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Load data, build models, extract results, and archive reports.",
+        "correct": false
+      },
+      {
+        "text": "Gather raw data, extract required information, clean and transform it, then load it into a repository.",
+        "correct": true
+      },
+      {
+        "text": "Transform data, run analytics, gather reports, then connect to sources.",
+        "correct": false
+      },
+      {
+        "text": "Extract data, load it, gather raw data, then standardize it.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company moves large chunks of data from a source to a destination at scheduled intervals. Which extraction approach is being used?",
+    "info": "Batch Processing คือการย้ายข้อมูลเป็นชุดขนาดใหญ่จากต้นทางไปปลายทางตามช่วงเวลาที่กำหนดไว้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Feature extraction",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": false
+      },
+      {
+        "text": "Batch processing",
+        "correct": true
+      },
+      {
+        "text": "Incremental loading",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A system pulls data continuously in real time, transforms it while it is moving, and loads it into a repository. Which approach does this describe?",
+    "info": "Stream Processing ดึงข้อมูลแบบ Real-time และสามารถแปลงข้อมูลระหว่างทางก่อนโหลดลง Data Repository",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Full refresh",
+        "correct": false
+      },
+      {
+        "text": "Batch processing",
+        "correct": false
+      },
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which example is a data transformation described in the ETL slides?",
+    "info": "การทำให้รูปแบบข้อมูลและหน่วยวัดเป็นมาตรฐานเดียวกันเป็นหนึ่งในกิจกรรมของ Transform",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Creating a connection to a source database.",
+        "correct": false
+      },
+      {
+        "text": "Standardizing data formats and units of measurement.",
+        "correct": true
+      },
+      {
+        "text": "Moving a large data batch at scheduled intervals.",
+        "correct": false
+      },
+      {
+        "text": "Checking whether the destination server is available.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset contains repeated records that should not appear more than once. Which transformation should be applied?",
+    "info": "การลบข้อมูลซ้ำ (Duplicate Data) เป็นหนึ่งในวิธีปรับปรุงคุณภาพข้อมูลในขั้นตอน Transform",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Remove duplicate data.",
+        "correct": true
+      },
+      {
+        "text": "Perform an initial load.",
+        "correct": false
+      },
+      {
+        "text": "Create a new source connection.",
+        "correct": false
+      },
+      {
+        "text": "Run a full refresh before extraction.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A report requires only transactions from a particular product category. Which transformation is most appropriate?",
+    "info": "การ Filter ข้อมูลที่ไม่จำเป็นออก ช่วยให้เหลือเฉพาะข้อมูลที่ต้องการใช้ในการวิเคราะห์",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Enriching the dataset with unrelated records.",
+        "correct": false
+      },
+      {
+        "text": "Applying a full refresh to the source database.",
+        "correct": false
+      },
+      {
+        "text": "Filtering out data that is not required.",
+        "correct": true
+      },
+      {
+        "text": "Changing the extraction process to batch processing.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A transformation step finds records with missing values. Which action is explicitly listed in the slides?",
+    "info": "สไลด์ระบุ Fill Missing Data เป็นหนึ่งในงาน Transform เพื่อจัดการข้อมูลที่ขาดหาย",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Delete the entire data repository.",
+        "correct": false
+      },
+      {
+        "text": "Move all records back to the source database.",
+        "correct": false
+      },
+      {
+        "text": "Convert the records into a data lake.",
+        "correct": false
+      },
+      {
+        "text": "Fill missing data.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which transformation focuses on connecting related information across different tables?",
+    "info": "การสร้างความสัมพันธ์ของ Key ระหว่างตารางช่วยเชื่อมโยงข้อมูลที่เกี่ยวข้องกัน เป็นงานหนึ่งในขั้นตอน Transform",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Establishing key relationships across tables.",
+        "correct": true
+      },
+      {
+        "text": "Converting local time into ISO 8601.",
+        "correct": false
+      },
+      {
+        "text": "Moving records in scheduled batches.",
+        "correct": false
+      },
+      {
+        "text": "Performing an initial load into a repository.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company needs to enforce its own rules and check whether records satisfy data requirements. Which ETL activity matches this need?",
+    "info": "การใช้ Business Rules และ Data Validations เป็นการตรวจสอบและควบคุมข้อมูลตามเงื่อนไขที่กำหนด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Stream extraction",
+        "correct": false
+      },
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Applying business rules and data validations",
+        "correct": true
+      },
+      {
+        "text": "Full refresh",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A new data repository is being populated with all available data for the first time. Which loading type is appropriate?",
+    "info": "Initial Loading คือการนำข้อมูลทั้งหมดเข้าไปเติมใน Repository เพื่อเริ่มต้นการใช้งานครั้งแรก",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Incremental loading",
+        "correct": false
+      },
+      {
+        "text": "Full refresh",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": false
+      },
+      {
+        "text": "Initial loading",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A repository already contains data and receives periodic updates and modifications. Which loading type describes this process?",
+    "info": "Incremental Loading คือการนำ Update หรือ Modification ที่เกิดขึ้นเป็นระยะเข้าไปปรับปรุงข้อมูลเดิม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Incremental loading",
+        "correct": true
+      },
+      {
+        "text": "Full refresh",
+        "correct": false
+      },
+      {
+        "text": "Batch extraction",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team wants to erase a data table and reload it with fresh data. Which loading method should it select?",
+    "info": "Full Refresh คือการลบข้อมูลในตารางปลายทางแล้วโหลดข้อมูลใหม่ทั้งหมดเข้าไปอีกครั้ง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Full refresh",
+        "correct": true
+      },
+      {
+        "text": "Incremental loading",
+        "correct": false
+      },
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which item is included in load verification according to the slides?",
+    "info": "Load Verification มีการตรวจสอบ Missing หรือ Null Values เพื่อดูว่าข้อมูลที่โหลดมีค่าที่ขาดหายหรือไม่",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The number of data scientists assigned to a project.",
+        "correct": false
+      },
+      {
+        "text": "The programming language used by the source system.",
+        "correct": false
+      },
+      {
+        "text": "Missing or null values.",
+        "correct": true
+      },
+      {
+        "text": "The geographical location of the server administrator.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Besides checking data values, what system-related aspect is included in load verification?",
+    "info": "นอกจากตรวจสอบข้อมูลแล้ว สไลด์ยังระบุให้ตรวจสอบ Server Performance หลังการโหลดข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The visual design of analytics dashboards.",
+        "correct": false
+      },
+      {
+        "text": "The number of business rules created.",
+        "correct": false
+      },
+      {
+        "text": "The color categories used by the retailer.",
+        "correct": false
+      },
+      {
+        "text": "Server performance.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A data loading operation does not complete successfully. Which verification item directly addresses this situation?",
+    "info": "Load Failures เป็นรายการที่ต้องตรวจสอบในขั้นตอน Load Verification เพื่อค้นหาความผิดพลาดระหว่างการโหลด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Data enrichment",
+        "correct": false
+      },
+      {
+        "text": "Load failures",
+        "correct": true
+      },
+      {
+        "text": "Feature extraction",
+        "correct": false
+      },
+      {
+        "text": "Data sampling",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement about ELT is explicitly supported by the slides?",
+    "info": "ELT เหมาะกับการประมวลผลข้อมูลขนาดใหญ่ที่เป็น Unstructured Data และ Non-relational Data",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It helps process large sets of unstructured and non-relational data.",
+        "correct": true
+      },
+      {
+        "text": "It requires all data to be transformed before it can be loaded.",
+        "correct": false
+      },
+      {
+        "text": "It is intended only for small relational tables.",
+        "correct": false
+      },
+      {
+        "text": "It replaces the need for a data repository.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which destination is described as an ideal environment for ELT?",
+    "info": "สไลด์ระบุว่า ELT เหมาะกับ Data Lake เพราะสามารถนำข้อมูลดิบเข้าไปจัดเก็บก่อน แล้วค่อยทำการแปลงข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A local source file",
+        "correct": false
+      },
+      {
+        "text": "A transactional database only",
+        "correct": false
+      },
+      {
+        "text": "A data lake",
+        "correct": true
+      },
+      {
+        "text": "A reporting spreadsheet",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which advantage of ELT is related to the time between obtaining data and making it available?",
+    "info": "ข้อดีของ ELT คือช่วยลดระยะเวลาระหว่างการ Extract ข้อมูลกับการส่งมอบข้อมูลให้พร้อมใช้งาน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It removes the need for data storage.",
+        "correct": false
+      },
+      {
+        "text": "It shortens the cycle between extraction and delivery.",
+        "correct": true
+      },
+      {
+        "text": "It requires every record to be transformed immediately.",
+        "correct": false
+      },
+      {
+        "text": "It limits analysts to one type of analysis.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "How does ELT support the ingestion of raw data?",
+    "info": "ELT ช่วยให้สามารถนำข้อมูลดิบปริมาณมากเข้าสู่ระบบได้ทันทีที่ข้อมูลพร้อมใช้งาน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It allows raw data volumes to be ingested as soon as the data becomes available.",
+        "correct": true
+      },
+      {
+        "text": "It waits until every analytical model has been completed.",
+        "correct": false
+      },
+      {
+        "text": "It accepts only data that has already been cleaned and standardized.",
+        "correct": false
+      },
+      {
+        "text": "It requires data to be grouped into scheduled batches.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which ELT advantage is most directly useful when analysts want to explore data in different ways?",
+    "info": "ELT เปิดโอกาสให้นักวิเคราะห์และ Data Scientist มีความยืดหยุ่นมากขึ้นในการสำรวจและวิเคราะห์ข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It removes all unstructured data before storage.",
+        "correct": false
+      },
+      {
+        "text": "It prevents analysts from accessing raw data.",
+        "correct": false
+      },
+      {
+        "text": "It performs a full refresh after every query.",
+        "correct": false
+      },
+      {
+        "text": "It gives analysts and data scientists greater flexibility for exploratory data analysis.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Why can ELT support multiple use cases from the same ingested data?",
+    "info": "ELT สามารถ Transform เฉพาะข้อมูลที่จำเป็นต่อการวิเคราะห์แต่ละงาน ทำให้ข้อมูลที่จัดเก็บไว้ใช้กับหลาย Use Cases ได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Because it converts every dataset into a single fixed report.",
+        "correct": false
+      },
+      {
+        "text": "Because it transforms only the data required for a particular analysis.",
+        "correct": true
+      },
+      {
+        "text": "Because it stores only the final statistical model.",
+        "correct": false
+      },
+      {
+        "text": "Because it prevents data from being reused.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which type of workload is ELT described as being more suited to?",
+    "info": "สไลด์ระบุว่า ELT เหมาะกับการทำงานกับ Big Data มากกว่า เนื่องจากรองรับการนำเข้าข้อมูลดิบปริมาณมากและการแปลงภายหลัง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Small tasks performed only on desktop computers.",
+        "correct": false
+      },
+      {
+        "text": "Interactive queries with no stored data.",
+        "correct": false
+      },
+      {
+        "text": "Big Data workloads.",
+        "correct": true
+      },
+      {
+        "text": "Manual data entry in transactional systems.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which two data processing modes can a Data Pipeline support?",
+    "info": "Data Pipeline สามารถใช้งานได้ทั้งกับข้อมูลแบบ Batch และ Streaming",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Batch and streaming data.",
+        "correct": true
+      },
+      {
+        "text": "Structured data and spreadsheets only.",
+        "correct": false
+      },
+      {
+        "text": "Initial loading and full refresh only.",
+        "correct": false
+      },
+      {
+        "text": "Statistical modeling and visualization only.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which query workloads are supported by a Data Pipeline according to the slides?",
+    "info": "สไลด์ระบุว่า Data Pipeline รองรับทั้ง Long-running Batch Queries และ Smaller Interactive Queries",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Only long-running batch queries.",
+        "correct": false
+      },
+      {
+        "text": "Only small interactive queries.",
+        "correct": false
+      },
+      {
+        "text": "Only queries that generate visualizations.",
+        "correct": false
+      },
+      {
+        "text": "Both long-running batch queries and smaller interactive queries.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which destination is typical for a Data Pipeline, while still allowing other destinations?",
+    "info": "โดยทั่วไป Data Pipeline จะโหลดข้อมูลไปยัง Data Lake แต่สามารถส่งไปยังปลายทางอื่น เช่น Application และ Visualization Tools ได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A source-only transactional database.",
+        "correct": false
+      },
+      {
+        "text": "A data lake, as well as other applications and visualization tools.",
+        "correct": true
+      },
+      {
+        "text": "A programming language runtime only.",
+        "correct": false
+      },
+      {
+        "text": "A local staging area with no downstream system.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which combination is identified in the slides as resulting in a Data Pipeline?",
+    "info": "สไลด์อธิบายว่าเมื่อนำ Transactional Database, Programming Language, Processing Engine และ Data Warehouse มาทำงานร่วมกัน จะเกิดเป็น Data Pipeline",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A data lake, a dashboard, a statistical model, and a browser.",
+        "correct": false
+      },
+      {
+        "text": "A file format, a data sample, a report, and a data scientist.",
+        "correct": false
+      },
+      {
+        "text": "A transactional database, a programming language, a processing engine, and a data warehouse.",
+        "correct": true
+      },
+      {
+        "text": "A server, a network switch, a web page, and a spreadsheet.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which group of topics should a data engineer understand to transport data efficiently?",
+    "info": "สไลด์ระบุว่า Data Engineer ต้องเข้าใจรูปแบบข้อมูล การไหลของข้อมูล โครงสร้างข้อมูล โมเดลข้อมูล รวมถึง Server และ Security เพื่อขนส่งข้อมูลได้อย่างมีประสิทธิภาพ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Data formats, data flow, data structures, data models, server, and security.",
+        "correct": true
+      },
+      {
+        "text": "Dashboard colors, report titles, chart styles, and presentation layouts.",
+        "correct": false
+      },
+      {
+        "text": "Statistical formulas, model accuracy, sampling methods, and hypothesis tests only.",
+        "correct": false
+      },
+      {
+        "text": "Product pricing, customer preferences, marketing channels, and sales targets.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A retailer needs a quarterly count of blue products sold across several regional transaction databases. Which workflow best follows the example in the slides?",
+    "info": "แนวทางที่สอดคล้องกับตัวอย่างคือเชื่อมต่อฐานข้อมูลทุกพื้นที่ ดึงข้อมูล เพิ่ม Field ระบุ Location แปลงวันที่เป็น ISO 8601 โหลดเข้า Data Warehouse แล้วจึงนับสินค้าสีน้ำเงิน",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Build a model from one regional database, then estimate the remaining regions.",
+        "correct": false
+      },
+      {
+        "text": "Connect to all transaction databases, extract their data, add location tags, standardize dates, load the data warehouse, and count the blue products.",
+        "correct": true
+      },
+      {
+        "text": "Load each database into a data lake without extracting records, then count all products without filtering.",
+        "correct": false
+      },
+      {
+        "text": "Create a report in each region, combine only the totals, and skip data preparation.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data team must receive raw records continuously, make them available quickly, and postpone transformations until a specific analysis requires them. Which approach best matches these requirements?",
+    "info": "ELT สอดคล้องกับเงื่อนไขนี้ เพราะสามารถนำข้อมูลดิบเข้าไปก่อน แล้วค่อย Transform เฉพาะข้อมูลที่จำเป็นต่อการวิเคราะห์แต่ละงาน",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "ETL with full refresh after every extraction.",
+        "correct": false
+      },
+      {
+        "text": "Batch processing followed by immediate standardization of every field.",
+        "correct": false
+      },
+      {
+        "text": "ELT, because raw data can be ingested first and transformed later for particular analyses.",
+        "correct": true
+      },
+      {
+        "text": "Initial loading, because it is the method used for all continuous updates.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A pipeline receives a large data file every night at a scheduled time. The records are then cleaned and loaded into a repository. Which interpretation is most accurate?",
+    "info": "การย้ายข้อมูลเป็นชุดขนาดใหญ่ตามเวลาที่กำหนดคือ Batch Processing ส่วนการทำความสะอาดข้อมูลเป็นงานในขั้น Transform",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "The scheduled transfer is batch processing, and the subsequent cleaning is part of transformation.",
+        "correct": true
+      },
+      {
+        "text": "The scheduled transfer is stream processing because it happens automatically.",
+        "correct": false
+      },
+      {
+        "text": "The cleaning is extraction, and the scheduled transfer is load verification.",
+        "correct": false
+      },
+      {
+        "text": "The entire operation is incremental loading because it runs every night.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A destination table already contains historical records. The team wants to apply only new updates and modifications periodically without erasing the existing table. Which loading strategy fits best?",
+    "info": "Incremental Loading ใช้ปรับปรุงข้อมูลเดิมด้วย Update หรือ Modification ที่เกิดขึ้นเป็นระยะ โดยไม่จำเป็นต้องลบและโหลดข้อมูลทั้งตารางใหม่",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Full refresh",
+        "correct": false
+      },
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": false
+      },
+      {
+        "text": "Incremental loading",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A team decides that the destination table must be cleared and repopulated from fresh data during each scheduled reload. Which choice matches this requirement?",
+    "info": "Full Refresh ตรงกับเงื่อนไขนี้ เพราะเป็นการลบข้อมูลในตารางปลายทางและโหลดข้อมูลใหม่ทั้งหมด",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Initial loading",
+        "correct": false
+      },
+      {
+        "text": "Full refresh",
+        "correct": true
+      },
+      {
+        "text": "Incremental loading",
+        "correct": false
+      },
+      {
+        "text": "Stream processing",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company wants to keep large volumes of raw, unstructured, non-relational data in a data lake and let analysts transform only the portions needed for each investigation. Which statement best explains the design choice?",
+    "info": "ELT เหมาะกับข้อมูล Unstructured และ Non-relational ปริมาณมาก โดยสามารถโหลดข้อมูลดิบก่อนและแปลงเฉพาะส่วนที่ต้องใช้ภายหลังได้",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "ETL is required because all transformations must happen before data can be stored.",
+        "correct": false
+      },
+      {
+        "text": "Batch processing is the only approach that can store raw data.",
+        "correct": false
+      },
+      {
+        "text": "ELT is suitable because it supports raw-data ingestion and later, analysis-specific transformations.",
+        "correct": true
+      },
+      {
+        "text": "A Data Pipeline cannot send data to a data lake.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team combines a transactional database, a programming language, a processing engine, and a data warehouse. What broader solution does this combination represent?",
+    "info": "องค์ประกอบทั้งสี่ตรงกับตัวอย่างในสไลด์ที่ระบุว่าเมื่อนำมาทำงานร่วมกันจะเกิดเป็น Data Pipeline สำหรับเคลื่อนย้ายและจัดการข้อมูล",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "A data pipeline that moves and processes data between systems.",
+        "correct": true
+      },
+      {
+        "text": "A data validation rule that checks missing values.",
+        "correct": false
+      },
+      {
+        "text": "A full refresh operation on a data table.",
+        "correct": false
+      },
+      {
+        "text": "A statistical model used by a data scientist.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team is deciding how to divide responsibilities between two roles. One role must understand data formats, flow, structures, models, servers, and security to transport data. The other role will use the prepared data to build statistical models and perform mathematical computation. Which assignment is correct?",
+    "info": "Data Engineer รับผิดชอบความเข้าใจด้านรูปแบบและการไหลของข้อมูล รวมถึง Server และ Security เพื่อขนส่งข้อมูล ส่วน Data Scientist ใช้ข้อมูลสร้าง Statistical Models และคำนวณทางคณิตศาสตร์",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "The data scientist handles data transport, while the data engineer builds statistical models.",
+        "correct": false
+      },
+      {
+        "text": "Both responsibilities belong only to the data engineer.",
+        "correct": false
+      },
+      {
+        "text": "Both responsibilities belong only to the data scientist.",
+        "correct": false
+      },
+      {
+        "text": "The data engineer handles data transport, while the data scientist builds statistical models and performs mathematical computation.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "After data has been loaded, a team checks missing or null values, server performance, and load failures. Which stage of the described process are they performing?",
+    "info": "รายการตรวจสอบทั้งสามข้อเป็นสิ่งที่สไลด์ระบุไว้ใน Load Verification ซึ่งเป็นการตรวจสอบผลหลังการโหลดข้อมูล",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Extraction planning",
+        "correct": false
+      },
+      {
+        "text": "Load verification",
+        "correct": true
+      },
+      {
+        "text": "Data enrichment",
+        "correct": false
+      },
+      {
+        "text": "Exploratory data analysis",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A pipeline must support nightly large-scale queries, smaller interactive queries, and delivery to a visualization application. Which conclusion is supported by the slides?",
+    "info": "Data Pipeline รองรับทั้ง Long-running Batch Queries และ Smaller Interactive Queries อีกทั้งสามารถโหลดข้อมูลไปยัง Application และ Visualization Tools ได้ ไม่ได้จำกัดเฉพาะ Data Warehouse",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "A Data Pipeline supports only batch queries and must load exclusively into a data warehouse.",
+        "correct": false
+      },
+      {
+        "text": "A Data Pipeline supports only streaming data and cannot deliver to applications.",
+        "correct": false
+      },
+      {
+        "text": "A Data Pipeline can support both query workloads and can send data to destinations such as visualization tools.",
+        "correct": true
+      },
+      {
+        "text": "A Data Pipeline is limited to extracting data and does not include ETL or ELT.",
+        "correct": false
+      }
+    ]
+  }
+]

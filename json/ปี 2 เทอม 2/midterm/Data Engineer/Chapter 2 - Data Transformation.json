@@ -1,0 +1,1152 @@
+[
+  {
+    "text": "What is the primary purpose of data transformation?",
+    "info": "Data Transformation คือกระบวนการแปลงข้อมูลจากรูปแบบของระบบต้นทางให้เป็นรูปแบบที่ระบบปลายทางต้องการ",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To convert data from a source format into a format required by a destination system.",
+        "correct": true
+      },
+      {
+        "text": "To create a backup of the source system without changing any data.",
+        "correct": false
+      },
+      {
+        "text": "To remove the need for data storage in the destination system.",
+        "correct": false
+      },
+      {
+        "text": "To convert every dataset into a statistical model.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which data transformation step focuses on identifying and understanding data in its source format?",
+    "info": "Data Discovery เป็นขั้นตอนแรกที่ใช้ระบุและทำความเข้าใจข้อมูลในรูปแบบเดิมจากแหล่งข้อมูลต้นทาง",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Data mapping",
+        "correct": false
+      },
+      {
+        "text": "Code execution",
+        "correct": false
+      },
+      {
+        "text": "Data discovery",
+        "correct": true
+      },
+      {
+        "text": "Data review",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which type of data is highly organized and commonly arranged in rows and columns?",
+    "info": "Structured Data มีการจัดระเบียบชัดเจน มักอยู่ในรูปแบบแถวและคอลัมน์ และพบได้ใน Relational Database",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Unstructured data",
+        "correct": false
+      },
+      {
+        "text": "Structured data",
+        "correct": true
+      },
+      {
+        "text": "Qualitative data",
+        "correct": false
+      },
+      {
+        "text": "Freeform data",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes quantitative data?",
+    "info": "Quantitative Data เป็นข้อมูลเชิงปริมาณที่อธิบายด้วยตัวเลขได้ จึงสามารถใช้การคำนวณทางคณิตศาสตร์พื้นฐานได้",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "It is generally expressed through natural categories and language.",
+        "correct": false
+      },
+      {
+        "text": "It has no possible relationship with numerical values.",
+        "correct": false
+      },
+      {
+        "text": "It consists only of labels that cannot be compared mathematically.",
+        "correct": false
+      },
+      {
+        "text": "It can be described using numbers, allowing basic mathematical procedures.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which example is a categorical attribute rather than a numeric attribute?",
+    "info": "Education Level เป็น Categorical Attribute เพราะค่าของข้อมูลเป็นกลุ่มหรือสัญลักษณ์ เช่น High School, BS, MS และ PhD ไม่ใช่ค่าตัวเลขที่ใช้คำนวณโดยตรง",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Education level",
+        "correct": true
+      },
+      {
+        "text": "Height",
+        "correct": false
+      },
+      {
+        "text": "Age",
+        "correct": false
+      },
+      {
+        "text": "Frequency",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which measurement scale has unordered categories that can only be compared for equality?",
+    "info": "Nominal Scale ใช้กับข้อมูลประเภทกลุ่มที่ไม่มีลำดับ สามารถเปรียบเทียบได้เพียงว่าเท่ากันหรือไม่เท่ากัน",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Ordinal",
+        "correct": false
+      },
+      {
+        "text": "Interval",
+        "correct": false
+      },
+      {
+        "text": "Nominal",
+        "correct": true
+      },
+      {
+        "text": "Ratio",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which transformation technique removes repeated or irrelevant rows, columns, or fields from a dataset?",
+    "info": "Filtering ใช้คัดเลือกเฉพาะแถว คอลัมน์ หรือฟิลด์ที่ต้องการ และกำจัดข้อมูลซ้ำ ข้อมูลที่ไม่เกี่ยวข้อง หรือข้อมูลที่ไม่ควรแสดง",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Aggregation",
+        "correct": false
+      },
+      {
+        "text": "Filtering",
+        "correct": true
+      },
+      {
+        "text": "Enrichment",
+        "correct": false
+      },
+      {
+        "text": "Attribute construction",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which technique combines raw data into summary values such as average, minimum, maximum, sum, or count?",
+    "info": "Aggregation and Summarization คือการรวบรวมข้อมูลดิบและสรุปให้อยู่ในรูปแบบที่นำไปวิเคราะห์ทางสถิติได้ เช่น Average, Minimum, Maximum, Summation และ Count",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Discretization",
+        "correct": false
+      },
+      {
+        "text": "Translation",
+        "correct": false
+      },
+      {
+        "text": "Anonymization",
+        "correct": false
+      },
+      {
+        "text": "Aggregation and summarization",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which encoding method represents each category using a vector of zeros and ones?",
+    "info": "One Hot Encoding แปลงแต่ละหมวดหมู่เป็นเวกเตอร์ที่ประกอบด้วย 0 และ 1 โดย 1 หมายถึงมีคุณลักษณะนั้น และ 0 หมายถึงไม่มี",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "One Hot Encoding",
+        "correct": true
+      },
+      {
+        "text": "Ordinal Encoding",
+        "correct": false
+      },
+      {
+        "text": "Min-Max Normalization",
+        "correct": false
+      },
+      {
+        "text": "Dummy Encoding",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main purpose of anonymizing personal data before it is propagated?",
+    "info": "Anonymization ช่วยปกป้องความเป็นส่วนตัวก่อนส่งต่อข้อมูล โดยลบข้อมูลที่สามารถระบุตัวบุคคลได้ (Personally Identifiable Information)",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To preserve the original personal identifiers for easier analysis.",
+        "correct": false
+      },
+      {
+        "text": "To convert categorical values into ordered numbers.",
+        "correct": false
+      },
+      {
+        "text": "To protect privacy by removing personally identifiable information.",
+        "correct": true
+      },
+      {
+        "text": "To scale all numeric values into a range from zero to one.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which sequence correctly represents the five data transformation steps described in the slides?",
+    "info": "ลำดับที่ถูกต้องคือ Data Discovery เพื่อทำความเข้าใจข้อมูล, Data Mapping เพื่อกำหนดกฎการแปลง, Code Generation เพื่อสร้างโค้ด, Code Execution เพื่อประมวลผล และ Data Review เพื่อตรวจสอบผลลัพธ์",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Data mapping, data discovery, code execution, code generation, data review",
+        "correct": false
+      },
+      {
+        "text": "Data discovery, data mapping, code generation, code execution, data review",
+        "correct": true
+      },
+      {
+        "text": "Data discovery, code generation, data mapping, data review, code execution",
+        "correct": false
+      },
+      {
+        "text": "Code generation, data discovery, data mapping, code execution, data review",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "During data mapping, what is defined for individual fields?",
+    "info": "Data Mapping คือการกำหนดวิธีจัดการแต่ละฟิลด์ เช่น การ Map, Modify, Join, Filter หรือ Aggregate เพื่อให้ได้ผลลัพธ์ตามต้องการ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "How fields are mapped, modified, joined, filtered, or aggregated to produce the desired output.",
+        "correct": true
+      },
+      {
+        "text": "Which physical server must be purchased for the destination system.",
+        "correct": false
+      },
+      {
+        "text": "How the generated code should be scheduled for deletion.",
+        "correct": false
+      },
+      {
+        "text": "Which users are allowed to access the source database.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A transformation tool has already created executable code from defined mapping rules. What should happen next?",
+    "info": "หลัง Code Generation จะเข้าสู่ Code Execution โดยนำโค้ดที่สร้างขึ้นไปรันกับข้อมูลเพื่อสร้างผลลัพธ์ที่ต้องการ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Data discovery should be repeated before any processing.",
+        "correct": false
+      },
+      {
+        "text": "The mapping rules should be removed from the project.",
+        "correct": false
+      },
+      {
+        "text": "The code should be executed against the data to produce the desired output.",
+        "correct": true
+      },
+      {
+        "text": "The output should be reviewed before the code has run.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main objective of data review in a transformation workflow?",
+    "info": "Data Review เป็นขั้นตอนตรวจสอบว่าข้อมูลผลลัพธ์หลังการแปลงตรงตามข้อกำหนดที่กำหนดไว้หรือไม่",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To define the source data structure for the first time.",
+        "correct": false
+      },
+      {
+        "text": "To generate executable code from mapping rules.",
+        "correct": false
+      },
+      {
+        "text": "To select which fields should be joined.",
+        "correct": false
+      },
+      {
+        "text": "To ensure that the output data meets the transformation requirements.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A dataset contains records arranged consistently in rows and columns, with fields that fit a relational table. How should this data be classified?",
+    "info": "ข้อมูลที่จัดเรียงอย่างเป็นระเบียบในแถวและคอลัมน์ และเหมาะกับ Relational Database จัดเป็น Structured Data",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Unstructured data",
+        "correct": false
+      },
+      {
+        "text": "Structured data",
+        "correct": true
+      },
+      {
+        "text": "Qualitative data only",
+        "correct": false
+      },
+      {
+        "text": "Freeform data",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A collection contains documents, images, and other content without a predefined tabular structure. Which description best matches the slides?",
+    "info": "Unstructured Data ไม่มีโครงสร้างที่กำหนดไว้ล่วงหน้าและมีรูปแบบหลากหลาย สไลด์แนะนำให้พิจารณาใช้ Non-relational Database",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It is structured data and must be stored only in relational databases.",
+        "correct": false
+      },
+      {
+        "text": "It is quantitative data because every file has a size.",
+        "correct": false
+      },
+      {
+        "text": "It is unstructured data and may be suited to non-relational databases.",
+        "correct": true
+      },
+      {
+        "text": "It is ordinal data because files can be listed in folders.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "During data discovery, an engineer needs to understand the variables in a dataset. Which set of details is specifically listed in the slides?",
+    "info": "การตรวจสอบ Variables ควรระบุ Data Type, Data Format เช่น Text หรือ Integer, Range of Data และ Units of Measurement",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Data type, data format, range of data, and units of measurement.",
+        "correct": true
+      },
+      {
+        "text": "Database vendor, server price, user password, and network topology.",
+        "correct": false
+      },
+      {
+        "text": "Chart color, report title, screen size, and dashboard layout.",
+        "correct": false
+      },
+      {
+        "text": "Model accuracy, training epoch, optimizer, and loss function.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which example is quantitative data according to the distinction presented in the slides?",
+    "info": "Weight เป็นข้อมูลเชิงตัวเลข จึงจัดเป็น Quantitative Data ส่วน Hair Type, Education Category และ Color เป็นข้อมูลเชิงหมวดหมู่",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A customer's hair type",
+        "correct": false
+      },
+      {
+        "text": "A person's education category",
+        "correct": false
+      },
+      {
+        "text": "A product color label",
+        "correct": false
+      },
+      {
+        "text": "A measured weight",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which statement distinguishes qualitative data from quantitative data?",
+    "info": "Qualitative Data โดยทั่วไปอธิบายด้วยหมวดหมู่หรือภาษา ไม่ได้อธิบายด้วยตัวเลขเพื่อคำนวณทางคณิตศาสตร์พื้นฐานเหมือน Quantitative Data",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Qualitative data always has a real-valued domain.",
+        "correct": false
+      },
+      {
+        "text": "Qualitative data is generally described using natural categories and language rather than numbers and basic mathematics.",
+        "correct": true
+      },
+      {
+        "text": "Qualitative data must always be stored in a relational database.",
+        "correct": false
+      },
+      {
+        "text": "Qualitative data can always be meaningfully added and divided.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes a discrete numeric attribute?",
+    "info": "Discrete Attribute มีค่าเป็นจำนวนที่นับได้ อยู่ในเซตจำกัดหรืออนันต์แบบนับได้ เช่น จำนวนสิ่งของหรือจำนวนเต็ม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It can take any real value within a range.",
+        "correct": false
+      },
+      {
+        "text": "It consists only of categories without numerical meaning.",
+        "correct": false
+      },
+      {
+        "text": "It takes values from a finite or countably infinite set.",
+        "correct": true
+      },
+      {
+        "text": "It must be measured using a continuous physical instrument.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which variable is the clearest example of a continuous attribute?",
+    "info": "Height เป็น Continuous Attribute เพราะสามารถมีค่าเป็นจำนวนจริงได้ ไม่ได้จำกัดเฉพาะค่าจำนวนเต็ม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Number of students in a class",
+        "correct": false
+      },
+      {
+        "text": "Height",
+        "correct": true
+      },
+      {
+        "text": "Number of purchased items",
+        "correct": false
+      },
+      {
+        "text": "Integer-valued grade",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset stores education levels such as High School, BS, MS, and PhD. Which attribute type best describes this field?",
+    "info": "Education Level เป็น Categorical Attribute เพราะค่าของฟิลด์เป็นกลุ่มที่กำหนดไว้ และไม่ได้เป็นค่าตัวเลขโดยตรง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Categorical attribute",
+        "correct": true
+      },
+      {
+        "text": "Continuous numeric attribute",
+        "correct": false
+      },
+      {
+        "text": "Ratio-scaled numeric attribute",
+        "correct": false
+      },
+      {
+        "text": "Discrete count attribute",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A survey records responses as Unhappy, OK, and Happy. Which scale is most appropriate?",
+    "info": "Unhappy, OK และ Happy มีลำดับจากความรู้สึกน้อยไปมาก จึงเป็น Ordinal Scale ซึ่งเปรียบเทียบทั้งความเท่ากันและลำดับมากน้อยได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Nominal, because the categories have no order.",
+        "correct": false
+      },
+      {
+        "text": "Interval, because differences between responses are numerical.",
+        "correct": false
+      },
+      {
+        "text": "Ratio, because the categories have a true zero.",
+        "correct": false
+      },
+      {
+        "text": "Ordinal, because the categories have a meaningful order.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which comparison is valid for a nominal attribute according to the slides?",
+    "info": "Nominal Scale ไม่มีลำดับ จึงเปรียบเทียบได้เพียง Equality เช่น เท่ากันหรือไม่เท่ากัน ไม่สามารถจัดอันดับหรือคำนวณผลต่างได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Determining whether one category is greater than another.",
+        "correct": false
+      },
+      {
+        "text": "Calculating the numerical difference between two categories.",
+        "correct": false
+      },
+      {
+        "text": "Checking whether two category values are equal.",
+        "correct": true
+      },
+      {
+        "text": "Calculating the ratio between two category values.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement about ordinal attributes is correct?",
+    "info": "Ordinal Scale มีลำดับของค่า จึงเปรียบเทียบได้ทั้งความเท่ากันและความสัมพันธ์มากกว่า/น้อยกว่า แต่ไม่ได้หมายความว่าระยะห่างระหว่างระดับจะเท่ากัน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Their values are unordered and can only be checked for equality.",
+        "correct": false
+      },
+      {
+        "text": "Their values are ordered and can be compared using equality and inequality.",
+        "correct": true
+      },
+      {
+        "text": "Their values must have a true zero before they can be ranked.",
+        "correct": false
+      },
+      {
+        "text": "Their values always support multiplication and division.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A temperature dataset records values in degrees Celsius. Which measurement scale is used in the slides?",
+    "info": "อุณหภูมิหน่วยองศาเซลเซียสหรือฟาเรนไฮต์เป็น Interval Scale เพราะใช้คำนวณผลต่างได้ แต่ไม่มี True Zero สำหรับการเปรียบเทียบเป็นกี่เท่า",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Interval-scaled",
+        "correct": true
+      },
+      {
+        "text": "Ratio-scaled",
+        "correct": false
+      },
+      {
+        "text": "Nominal",
+        "correct": false
+      },
+      {
+        "text": "Ordinal",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset records people's ages in years. Which measurement scale is appropriate according to the slides?",
+    "info": "Age เป็น Ratio Scale เพราะมีศูนย์แท้ (True Zero) และสามารถเปรียบเทียบทั้งผลต่างและอัตราส่วนได้ เช่น อายุ 20 ปีเป็นสองเท่าของ 10 ปี",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Nominal",
+        "correct": false
+      },
+      {
+        "text": "Ordinal",
+        "correct": false
+      },
+      {
+        "text": "Interval-scaled",
+        "correct": false
+      },
+      {
+        "text": "Ratio-scaled",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which statistical measure is available for nominal, ordinal, interval-scaled, and ratio-scaled data according to the summary table?",
+    "info": "ตารางสรุปในสไลด์ระบุว่า Mode ใช้ได้กับข้อมูลทั้ง 4 ระดับ ได้แก่ Nominal, Ordinal, Interval และ Ratio",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Mean",
+        "correct": false
+      },
+      {
+        "text": "Mode",
+        "correct": true
+      },
+      {
+        "text": "Median",
+        "correct": false
+      },
+      {
+        "text": "Standard deviation",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "According to the summary table, which measurement scales support the median?",
+    "info": "Median ใช้ได้กับ Ordinal, Interval และ Ratio Scale เพราะข้อมูลต้องสามารถจัดลำดับได้ แต่ Nominal ไม่มีลำดับ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Nominal only",
+        "correct": false
+      },
+      {
+        "text": "Nominal and ordinal",
+        "correct": false
+      },
+      {
+        "text": "Ordinal, interval-scaled, and ratio-scaled",
+        "correct": true
+      },
+      {
+        "text": "Interval-scaled and ratio-scaled only",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which measurement scales support calculating the mean according to the summary table?",
+    "info": "Mean ใช้ได้กับ Interval และ Ratio Scale ตามตารางสรุป เพราะข้อมูลสองระดับนี้รองรับการคำนวณเชิงตัวเลขที่เหมาะสม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Interval-scaled and ratio-scaled",
+        "correct": true
+      },
+      {
+        "text": "Nominal and ordinal",
+        "correct": false
+      },
+      {
+        "text": "Nominal and interval-scaled",
+        "correct": false
+      },
+      {
+        "text": "All four measurement scales",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Web data arrives as hierarchical JSON or XML, but the destination requires rows and columns. Which operation is described in the slides?",
+    "info": "Translation and Mapping สามารถแปลงข้อมูลจากโครงสร้าง JSON หรือ XML แบบลำดับชั้นให้เป็นข้อมูลแบบแถวและคอลัมน์ตามที่ระบบปลายทางต้องการ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Anonymization",
+        "correct": false
+      },
+      {
+        "text": "Translation and mapping",
+        "correct": true
+      },
+      {
+        "text": "Ordinal encoding",
+        "correct": false
+      },
+      {
+        "text": "Z-score normalization",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A report should not display clients' addresses or Social Security numbers, even though these fields exist in the source dataset. Which operation should be used?",
+    "info": "Filtering สามารถเลือกเฉพาะแถวหรือฟิลด์ที่จำเป็น และตัดข้อมูลที่ไม่ต้องการหรือข้อมูลอ่อนไหวออกจากรายงานได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Aggregation",
+        "correct": false
+      },
+      {
+        "text": "Attribute construction",
+        "correct": false
+      },
+      {
+        "text": "Filtering",
+        "correct": true
+      },
+      {
+        "text": "Discretization",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company converts transaction timestamps into hourly sales counts. Which transformation does this represent?",
+    "info": "การรวม Transaction ตามช่วงเวลาแล้วสรุปเป็นจำนวนยอดขายรายชั่วโมงเป็น Aggregation and Summarization",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Aggregation and summarization",
+        "correct": true
+      },
+      {
+        "text": "Attribute construction",
+        "correct": false
+      },
+      {
+        "text": "Ordinal encoding",
+        "correct": false
+      },
+      {
+        "text": "Encryption",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset contains height and weight. The engineer creates a new BMI field using these existing attributes. Which transformation is this?",
+    "info": "Attribute Construction คือการสร้างและเพิ่ม Attribute ใหม่จาก Attribute เดิม เช่น คำนวณ BMI จากข้อมูล Height และ Weight",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Filtering",
+        "correct": false
+      },
+      {
+        "text": "Translation",
+        "correct": false
+      },
+      {
+        "text": "Discretization",
+        "correct": false
+      },
+      {
+        "text": "Attribute construction",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A continuous measurement is converted into a finite number of intervals, with a specific value or category associated with each interval. Which technique is used?",
+    "info": "Discretization คือการแปลงค่าของ Attribute แบบ Continuous ให้เป็นช่วงหรือกลุ่มที่มีจำนวนจำกัด พร้อมกำหนดค่าหรือหมวดหมู่ให้แต่ละช่วง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Enrichment",
+        "correct": false
+      },
+      {
+        "text": "Discretization",
+        "correct": true
+      },
+      {
+        "text": "Filtering",
+        "correct": false
+      },
+      {
+        "text": "One Hot Encoding",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A customer table is updated with the grand total of each customer's transactions. Which transformation best describes this operation?",
+    "info": "Enrichment คือการรวมข้อมูลจากหลายแหล่งเพื่อเพิ่มรายละเอียดให้ข้อมูลเดิม เช่น รวมยอด Transaction ของลูกค้าแล้วเพิ่มลงใน Customer Information Table",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Anonymization",
+        "correct": false
+      },
+      {
+        "text": "Filtering",
+        "correct": false
+      },
+      {
+        "text": "Enrichment",
+        "correct": true
+      },
+      {
+        "text": "Min-Max normalization",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A full name field is separated into first name, middle name, and last name. Which technique is this example of?",
+    "info": "สไลด์ยกตัวอย่างการแยก Full Name ออกเป็น First Name, Middle Name และ Last Name ไว้ในหัวข้อ Enrichment",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Enrichment",
+        "correct": true
+      },
+      {
+        "text": "Aggregation",
+        "correct": false
+      },
+      {
+        "text": "Code execution",
+        "correct": false
+      },
+      {
+        "text": "Ratio scaling",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement describes the purpose of normalization in data mining?",
+    "info": "Normalization คือการแปลงข้อมูลต้นทางให้อยู่ในรูปแบบที่ช่วยให้ประมวลผลได้อย่างมีประสิทธิภาพ เช่น ทำให้ Algorithm ทำงานง่ายและมีประสิทธิภาพขึ้น",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To convert every categorical variable into a single text label.",
+        "correct": false
+      },
+      {
+        "text": "To remove all records that have different units.",
+        "correct": false
+      },
+      {
+        "text": "To ensure that every numeric variable has the same original minimum and maximum.",
+        "correct": false
+      },
+      {
+        "text": "To convert source data into a format that supports more effective processing.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What range does Min-Max normalization target for a variable?",
+    "info": "Min-Max Normalization ปรับสเกลตัวแปรให้ค่าที่ได้อยู่ระหว่าง 0 ถึง 1 โดยใช้ค่าต่ำสุดและค่าสูงสุดของข้อมูลเดิม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "A mean of zero and a standard deviation of one.",
+        "correct": false
+      },
+      {
+        "text": "Values between zero and one.",
+        "correct": true
+      },
+      {
+        "text": "Values between negative one and positive one.",
+        "correct": false
+      },
+      {
+        "text": "A minimum of zero with no upper limit.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What are the target mean and standard deviation of Z-score normalization?",
+    "info": "Z-score Normalization ปรับข้อมูลให้มีค่าเฉลี่ย (Mean) เท่ากับ 0 และส่วนเบี่ยงเบนมาตรฐาน (Standard Deviation) เท่ากับ 1",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Mean of one and standard deviation of zero.",
+        "correct": false
+      },
+      {
+        "text": "Mean of zero and standard deviation of one.",
+        "correct": true
+      },
+      {
+        "text": "Mean of zero and standard deviation of zero.",
+        "correct": false
+      },
+      {
+        "text": "Mean of one and standard deviation of one.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A source system stores dates as abbreviated month names and faculty identifiers as numeric codes. The destination requires full month names and descriptive faculty names. Which transformation plan is most suitable?",
+    "info": "กรณีนี้ต้องแปลงค่ารหัสและรูปแบบให้เป็นค่าที่ระบบปลายทางเข้าใจ จึงใช้ Translation and Mapping เช่น แปลงชื่อเดือนย่อเป็นชื่อเต็ม และ Map รหัสคณะเป็นชื่อคณะ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use aggregation to calculate averages for both fields.",
+        "correct": false
+      },
+      {
+        "text": "Use discretization to divide the month and faculty codes into intervals.",
+        "correct": false
+      },
+      {
+        "text": "Use translation and mapping to convert the codes and formats into destination values.",
+        "correct": true
+      },
+      {
+        "text": "Use anonymization to remove the month and faculty fields.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset contains temperatures of 10°C and 20°C. Which conclusion is valid based on the interval scale described in the slides?",
+    "info": "อุณหภูมิองศาเซลเซียสเป็น Interval Scale จึงคำนวณผลต่างได้ว่าเพิ่มขึ้น 10°C แต่ไม่สามารถสรุปว่า 20°C ร้อนเป็นสองเท่าของ 10°C เพราะไม่มี True Zero",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "The second temperature is twice as hot as the first because 20 is twice 10.",
+        "correct": false
+      },
+      {
+        "text": "The second temperature is 10°C higher, but it cannot be described as twice as hot.",
+        "correct": true
+      },
+      {
+        "text": "The first temperature has a true zero that makes ratio calculations valid.",
+        "correct": false
+      },
+      {
+        "text": "The two temperatures cannot be compared using subtraction.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data analyst wants to calculate the mean, compare differences, and compute ratios between values. Which measurement scale provides all of these capabilities in the slide summary?",
+    "info": "Ratio Scale รองรับ Mean, การคำนวณผลต่าง และการคำนวณอัตราส่วนระหว่างค่า อีกทั้งมี True Zero จึงรองรับการคูณและหารตามตารางสรุป",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Nominal",
+        "correct": false
+      },
+      {
+        "text": "Ordinal",
+        "correct": false
+      },
+      {
+        "text": "Interval-scaled",
+        "correct": false
+      },
+      {
+        "text": "Ratio-scaled",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A numeric variable has a minimum value of 10, a maximum value of 50, and an observed value of 30. What is its Min-Max normalized value?",
+    "info": "ใช้สูตร Min-Max: (x - xmin) / (xmax - xmin) = (30 - 10) / (50 - 10) = 20/40 = 0.50",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "0.25",
+        "correct": false
+      },
+      {
+        "text": "0.40",
+        "correct": false
+      },
+      {
+        "text": "0.50",
+        "correct": true
+      },
+      {
+        "text": "0.75",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A value is 80, the dataset mean is 60, and the standard deviation is 10. What is the Z-score?",
+    "info": "ใช้สูตร Z-score: (x - Mean) / Standard Deviation = (80 - 60) / 10 = 2 ดังนั้นค่าที่ได้คือ 2",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "0.5",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": true
+      },
+      {
+        "text": "6",
+        "correct": false
+      },
+      {
+        "text": "8",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A dataset contains three categories: Red, Green, and Blue. If One Hot Encoding is applied, how many binary features are needed to represent the categories?",
+    "info": "One Hot Encoding สร้างหนึ่ง Feature ต่อหนึ่ง Category ดังนั้นมี 3 หมวดหมู่จึงต้องใช้ 3 Features โดยแต่ละแถวจะมี 1 ในตำแหน่งของหมวดหมู่นั้นและ 0 ในตำแหน่งอื่น",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "One feature for all three categories.",
+        "correct": false
+      },
+      {
+        "text": "Two features, because one category must always be omitted.",
+        "correct": false
+      },
+      {
+        "text": "Four features, including an additional unknown category.",
+        "correct": false
+      },
+      {
+        "text": "Three features, with one binary feature for each category.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A categorical variable has five possible labels. How many features does Dummy Encoding use to represent these labels?",
+    "info": "Dummy Encoding ใช้ N-1 Features เพื่อแทน N Labels ดังนั้นเมื่อมี 5 Labels จะใช้ 5-1 = 4 Features",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Four features",
+        "correct": true
+      },
+      {
+        "text": "Five features",
+        "correct": false
+      },
+      {
+        "text": "Six features",
+        "correct": false
+      },
+      {
+        "text": "Three features",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A temperature category has the ordered values Cold, Warm, Hot, and Very Hot. Which encoding preserves this order as shown in the slides?",
+    "info": "Ordinal Encoding รักษาลำดับของหมวดหมู่ไว้ โดยกำหนดค่าเป็น 1 ถึงจำนวนหมวดหมู่ เช่น Cold=1, Warm=2, Hot=3 และ Very Hot=4",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "One Hot Encoding with four unrelated binary columns.",
+        "correct": false
+      },
+      {
+        "text": "Dummy Encoding with three binary columns.",
+        "correct": false
+      },
+      {
+        "text": "Ordinal Encoding using values 1, 2, 3, and 4 in the same order.",
+        "correct": true
+      },
+      {
+        "text": "Nominal encoding that assigns arbitrary labels without order.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company must share a dataset containing personal identifiers. The slides mention both removing personally identifiable information and encrypting private data. Which statement best reflects these measures?",
+    "info": "Anonymization ใช้ลบข้อมูลที่สามารถระบุตัวบุคคลได้ ส่วน Encryption ใช้ปกป้องข้อมูลส่วนตัว โดยสไลด์ระบุว่าสามารถเข้ารหัสได้หลายระดับ ตั้งแต่ Cell ในฐานข้อมูลไปจนถึง Record หรือ Field",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Both measures are forms of aggregation used to calculate summary statistics.",
+        "correct": false
+      },
+      {
+        "text": "Anonymization removes personally identifiable information, while encryption protects private data.",
+        "correct": true
+      },
+      {
+        "text": "Encryption converts categorical labels into numeric values, while anonymization standardizes ranges.",
+        "correct": false
+      },
+      {
+        "text": "Both measures are used only to convert continuous values into intervals.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team must prepare customer data for a machine learning model. The source contains category labels, numeric measurements with different scales, and personal identifiers. Which combined plan best matches the techniques in the slides?",
+    "info": "แนวทางนี้เลือกใช้เทคนิคให้เหมาะกับชนิดข้อมูล: เข้ารหัส Categorical Data เพื่อให้โมเดลใช้ตัวเลขได้, Normalize Numeric Data เพื่อปรับสเกล และ Anonymize ข้อมูลที่ระบุตัวบุคคลได้ก่อนส่งต่อ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use aggregation for every field, then keep all personal identifiers unchanged.",
+        "correct": false
+      },
+      {
+        "text": "Use ordinal encoding for every category, even when no order exists, and skip numeric scaling.",
+        "correct": false
+      },
+      {
+        "text": "Use filtering only, because encoding and normalization are not data transformation methods.",
+        "correct": false
+      },
+      {
+        "text": "Encode categorical data appropriately, normalize numeric data when needed, and anonymize personally identifiable information before propagation.",
+        "correct": true
+      }
+    ]
+  }
+]

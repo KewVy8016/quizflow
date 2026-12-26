@@ -1,0 +1,1152 @@
+[
+  {
+    "text": "What is the primary purpose of authentication?",
+    "info": "Authentication คือการพิสูจน์ตัวตนของผู้ร้องขอ เช่น การตรวจสอบ Username, Password หรือ Multi-Factor Authentication (MFA)",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To verify the identity of a person or system requesting access.",
+        "correct": true
+      },
+      {
+        "text": "To determine which database tables a user can modify.",
+        "correct": false
+      },
+      {
+        "text": "To record every change made to an AWS resource.",
+        "correct": false
+      },
+      {
+        "text": "To encrypt files stored in a data lake.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does authorization determine?",
+    "info": "Authorization เกิดขึ้นหลัง Authentication และใช้กำหนดว่าตัวตนที่ผ่านการยืนยันแล้วมีสิทธิ์เข้าถึงหรือดำเนินการอะไรกับ Resource ได้บ้าง",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Whether a user's password is correct.",
+        "correct": false
+      },
+      {
+        "text": "Which actions an authenticated identity is allowed to perform on a resource.",
+        "correct": true
+      },
+      {
+        "text": "Whether an application has enough CPU capacity.",
+        "correct": false
+      },
+      {
+        "text": "Which encryption algorithm is used to protect a file.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What does the principle of least privilege require?",
+    "info": "Principle of Least Privilege คือการให้สิทธิ์เท่าที่จำเป็นต่อการทำงาน เริ่มจากสิทธิ์ขั้นต่ำ เพิ่มเมื่อจำเป็น และเพิกถอนสิทธิ์ที่ไม่ต้องใช้งานแล้ว",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Give every employee administrator access to avoid permission issues.",
+        "correct": false
+      },
+      {
+        "text": "Grant permissions once and never review them.",
+        "correct": false
+      },
+      {
+        "text": "Grant only the permissions required to perform a task.",
+        "correct": true
+      },
+      {
+        "text": "Allow access to all resources within the same AWS account.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is data at rest?",
+    "info": "Data at Rest คือข้อมูลที่ถูกจัดเก็บอยู่ใน Storage เช่น Database, Disk หรือ Object Storage ไม่ว่าจะจัดเก็บไว้นานเพียงใด",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Data being transferred between two applications.",
+        "correct": false
+      },
+      {
+        "text": "Data actively moving through a streaming pipeline.",
+        "correct": false
+      },
+      {
+        "text": "Data being entered into a web form.",
+        "correct": false
+      },
+      {
+        "text": "Data that persists in nonvolatile storage.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What is data in transit?",
+    "info": "Data in Transit คือข้อมูลที่กำลังส่งผ่านเครือข่ายจากระบบหนึ่งไปยังอีกระบบหนึ่ง จึงควรเข้ารหัสและตรวจสอบความถูกต้องของการสื่อสาร",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Data being sent from one system to another.",
+        "correct": true
+      },
+      {
+        "text": "Data stored in an encrypted database.",
+        "correct": false
+      },
+      {
+        "text": "Data that has been archived for a long period.",
+        "correct": false
+      },
+      {
+        "text": "Data that is no longer being accessed.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is used to create and manage cryptographic keys?",
+    "info": "AWS KMS ใช้สร้างและจัดการ Cryptographic Keys โดยมี Hardware Security Modules (HSMs) ช่วยปกป้อง Key และกำหนด Usage Policies ได้",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "AWS Key Management Service (AWS KMS)",
+        "correct": true
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudFormation",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service records actions performed by users, roles, and AWS services as events?",
+    "info": "AWS CloudTrail บันทึกกิจกรรมและการกระทำใน AWS Account เช่น การดำเนินการของ User, Role หรือ AWS Service เพื่อใช้ตรวจสอบและ Audit",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Amazon CloudWatch",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail",
+        "correct": true
+      },
+      {
+        "text": "AWS Application Auto Scaling",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service provides monitoring and observability for resource and application health?",
+    "info": "Amazon CloudWatch ใช้ Monitoring และ Observability โดยรวบรวม Metrics และข้อมูลที่เกี่ยวข้อง เพื่อตรวจสอบสุขภาพและแก้ไขปัญหาของ Infrastructure",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "AWS IAM",
+        "correct": false
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon CloudWatch",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What does horizontal scaling do?",
+    "info": "Horizontal Scaling คือการเพิ่มจำนวน Instance หรือเครื่องคอมพิวเตอร์เข้ามาในระบบ เพื่อเพิ่ม Capacity โดยไม่จำเป็นต้องเพิ่มขนาดเครื่องเดิม",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Adds more instances or computers to a system.",
+        "correct": true
+      },
+      {
+        "text": "Adds more CPU and memory to one existing instance.",
+        "correct": false
+      },
+      {
+        "text": "Reduces the number of application components.",
+        "correct": false
+      },
+      {
+        "text": "Moves all application data to a different region.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is Infrastructure as Code (IaC)?",
+    "info": "Infrastructure as Code (IaC) คือการกำหนด สร้าง ปรับปรุง และลบ Infrastructure ด้วย Code ทำให้การ Deploy ทำซ้ำได้และลดขั้นตอน Manual",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "A method for manually configuring each cloud resource through a console.",
+        "correct": false
+      },
+      {
+        "text": "A way to define and manage infrastructure programmatically using code.",
+        "correct": true
+      },
+      {
+        "text": "A database format used to store application logs.",
+        "correct": false
+      },
+      {
+        "text": "A monitoring technique for measuring CPU utilization.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Under the AWS shared responsibility model, which task is primarily the customer's responsibility?",
+    "info": "Customer รับผิดชอบ Security in the Cloud เช่น Customer Data, Identity and Access Management, Platform, Applications, Operating System, Network และ Firewall Configuration ตามขอบเขตของบริการ ส่วน AWS ดูแล Security of the Cloud",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Maintaining the physical security of AWS data centers.",
+        "correct": false
+      },
+      {
+        "text": "Replacing failed hardware in AWS facilities.",
+        "correct": false
+      },
+      {
+        "text": "Managing customer data, identities, permissions, and operating-system configurations where applicable.",
+        "correct": true
+      },
+      {
+        "text": "Maintaining the global infrastructure and Availability Zones.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly describes the relationship between authentication and authorization?",
+    "info": "Authentication ใช้ยืนยันว่าใครเป็นผู้ร้องขอ ส่วน Authorization ใช้กำหนดระดับสิทธิ์ของตัวตนนั้น โดย Authorization จะเกิดขึ้นหลังยืนยันตัวตนแล้ว",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Authorization establishes identity, and authentication assigns permissions.",
+        "correct": false
+      },
+      {
+        "text": "Both processes perform the same function at the same time.",
+        "correct": false
+      },
+      {
+        "text": "Authentication determines resource permissions before a user provides credentials.",
+        "correct": false
+      },
+      {
+        "text": "Authentication verifies identity, and authorization determines the permitted level of access afterward.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which CloudFormation template section stores static key-value pairs that can be referenced elsewhere in the template?",
+    "info": "Mappings ใช้เก็บชุดค่าคงที่ในรูปแบบ Key-Value ที่สามารถอ้างอิงจากส่วนอื่นของ Template ได้ เช่น การเลือกค่าตาม Region หรือ Environment",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Parameters",
+        "correct": false
+      },
+      {
+        "text": "Mappings",
+        "correct": true
+      },
+      {
+        "text": "Resources",
+        "correct": false
+      },
+      {
+        "text": "Outputs",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which protection is especially relevant when sensitive files are stored in an Amazon S3 bucket?",
+    "info": "ไฟล์ที่จัดเก็บใน S3 เป็น Data at Rest จึงควรเปิด Encryption at Rest ควบคู่กับ Access Control และ Audit Data Access Logs",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Encrypting network traffic only while uploading the files.",
+        "correct": false
+      },
+      {
+        "text": "Monitoring CPU utilization on the client application.",
+        "correct": false
+      },
+      {
+        "text": "Enforcing encryption at rest and controlling access to the stored objects.",
+        "correct": true
+      },
+      {
+        "text": "Using a scaling policy to increase the number of storage instances.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which set of controls best protects data while it is being transmitted between systems?",
+    "info": "Data in Transit ควรใช้ Encryption in Transit จัดการ Certificate และ Key อย่างปลอดภัย รวมถึง Authenticate การสื่อสารระหว่างระบบ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Database backups, storage encryption, and retention policies only.",
+        "correct": false
+      },
+      {
+        "text": "CPU monitoring, scheduled scaling, and resource tagging.",
+        "correct": false
+      },
+      {
+        "text": "Data cataloging, schema discovery, and table partitioning.",
+        "correct": false
+      },
+      {
+        "text": "Encryption in transit, secure certificate and key management, and authenticated network communications.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What role do hardware security modules (HSMs) play in AWS KMS?",
+    "info": "HSMs เป็น Hardware ที่ช่วยปกป้อง Cryptographic Keys ในกระบวนการจัดการ Key ของ AWS KMS",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "They help protect cryptographic keys.",
+        "correct": true
+      },
+      {
+        "text": "They automatically assign IAM permissions to users.",
+        "correct": false
+      },
+      {
+        "text": "They collect application performance metrics.",
+        "correct": false
+      },
+      {
+        "text": "They create CloudFormation stacks.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best distinguishes logging from monitoring?",
+    "info": "Logging คือการรวบรวมและบันทึก Activity หรือ Events ส่วน Monitoring คือการตรวจสอบ Security และ Performance อย่างต่อเนื่องเพื่อค้นหาปัญหาหรือความผิดปกติ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Logging continuously evaluates performance, while monitoring stores user identity records.",
+        "correct": false
+      },
+      {
+        "text": "Logging encrypts data, while monitoring grants resource permissions.",
+        "correct": false
+      },
+      {
+        "text": "Logging creates scaling plans, while monitoring deploys infrastructure.",
+        "correct": false
+      },
+      {
+        "text": "Logging records activity and events, while monitoring continuously checks security and performance.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A company must classify sensitive datasets before making them available for analysis. Which activity is required to maintain classification information?",
+    "info": "ควรบันทึก Data Classifications ลงใน Data Catalog เพื่อให้สามารถค้นหาและนำข้อมูลการจัดประเภทไปใช้ควบคุมการเข้าถึงและการจัดการข้อมูลได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Record data classifications in the Data Catalog.",
+        "correct": true
+      },
+      {
+        "text": "Store classification labels only in a developer's local notes.",
+        "correct": false
+      },
+      {
+        "text": "Remove ownership information after data ingestion.",
+        "correct": false
+      },
+      {
+        "text": "Convert all sensitive records into unstructured files.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly describes the AWSTemplateFormatVersion, Description, and Metadata sections of a CloudFormation template?",
+    "info": "AWSTemplateFormatVersion ใช้ระบุเวอร์ชันของรูปแบบ Template, Description ใช้อธิบายวัตถุประสงค์ของ Template และ Metadata ใช้เก็บข้อมูลเพิ่มเติมที่เกี่ยวข้องกับ Template",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "AWSTemplateFormatVersion identifies the template format version, Description provides a human-readable summary, and Metadata stores additional template information.",
+        "correct": true
+      },
+      {
+        "text": "AWSTemplateFormatVersion defines IAM permissions, Description creates resources, and Metadata stores stack outputs.",
+        "correct": false
+      },
+      {
+        "text": "AWSTemplateFormatVersion sets scaling thresholds, Description defines conditions, and Metadata encrypts parameters.",
+        "correct": false
+      },
+      {
+        "text": "AWSTemplateFormatVersion lists resource properties, Description defines mappings, and Metadata controls stack deletion.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which combination is required when protecting classified data throughout its lifecycle?",
+    "info": "การปกป้องข้อมูลที่มีการจัดประเภทต้องบันทึก Classification, ใช้ Encryption Policy และ Retention Policy และควรรักษาข้อกำหนดเดิมเมื่อส่งข้อมูลไปยัง Downstream Systems",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Use encryption only during ingestion and remove all classifications afterward.",
+        "correct": false
+      },
+      {
+        "text": "Keep the classification in the source system but allow downstream systems to ignore it.",
+        "correct": false
+      },
+      {
+        "text": "Record classifications, implement encryption and retention policies, and preserve the classifications downstream.",
+        "correct": true
+      },
+      {
+        "text": "Store all data without access controls to simplify analytics.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which access-control approach determines permissions based on a user's assigned role?",
+    "info": "Role-Based Access Control (RBAC) กำหนดสิทธิ์ตาม Role ที่ผู้ใช้ได้รับ ส่วน ABAC พิจารณาจาก Attributes ของ User, Resource หรือ Environment",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Attribute-based access control (ABAC)",
+        "correct": false
+      },
+      {
+        "text": "Multi-factor authentication (MFA)",
+        "correct": false
+      },
+      {
+        "text": "Federated logging",
+        "correct": false
+      },
+      {
+        "text": "Role-based access control (RBAC)",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which activity helps protect the infrastructure that runs an analytics workload?",
+    "info": "การป้องกัน Workload Infrastructure ต้องป้องกันการเข้าถึงที่ไม่ตั้งใจ ใช้ Least Privilege ติดตามการเปลี่ยนแปลงและกิจกรรมผู้ใช้ และรักษาความปลอดภัยของ Audit Logs",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Prevent unintended access, apply least-privilege policies, monitor changes and user activity, and secure audit logs.",
+        "correct": true
+      },
+      {
+        "text": "Allow all users to modify infrastructure to reduce operational delays.",
+        "correct": false
+      },
+      {
+        "text": "Disable monitoring after the infrastructure has been deployed.",
+        "correct": false
+      },
+      {
+        "text": "Store audit logs in a location where administrators cannot retrieve them.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which sequence correctly represents the major phases of a machine learning lifecycle?",
+    "info": "ML Lifecycle เริ่มจาก Identify the Business Goal, Frame the ML Problem, Collect Data, Pre-process Data, Engineer Features, Train/Tune/Evaluate, Deploy และ Monitor โดย Process Data ครอบคลุมขั้นตอนการเตรียมข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Deploy, collect data, identify the business goal, monitor, and train.",
+        "correct": false
+      },
+      {
+        "text": "Identify the business goal, frame the ML problem, collect and process data, engineer features, train and evaluate, deploy, and monitor.",
+        "correct": true
+      },
+      {
+        "text": "Collect data, deploy, identify the business goal, train, and stop monitoring.",
+        "correct": false
+      },
+      {
+        "text": "Train the model, identify the business goal, delete data, and deploy.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What should be validated when identifying the business goal for an ML project?",
+    "info": "ในขั้น Identify the Business Goal ควรตรวจสอบ Privacy และ License Terms ของ ML Software รวมถึงความเหมาะสมในการนำไปใช้กับเป้าหมายทางธุรกิจ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Whether the model can be deployed without any data.",
+        "correct": false
+      },
+      {
+        "text": "Whether every user should have administrator access.",
+        "correct": false
+      },
+      {
+        "text": "Privacy and license terms associated with the ML software and intended use.",
+        "correct": true
+      },
+      {
+        "text": "Whether the model can store all available personal information.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which practice helps reduce data exposure during ML data processing?",
+    "info": "Data Minimization คือการเก็บเฉพาะข้อมูลที่มีความจำเป็นต่อเป้าหมายทางธุรกิจ ช่วยลดพื้นที่เสี่ยงและโอกาสที่ข้อมูลส่วนตัวหรือข้อมูลสำคัญจะรั่วไหล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Keep only data that has a legitimate business need.",
+        "correct": true
+      },
+      {
+        "text": "Copy every available record into the training environment.",
+        "correct": false
+      },
+      {
+        "text": "Disable data lineage to reduce metadata storage.",
+        "correct": false
+      },
+      {
+        "text": "Allow training jobs to retain all source data indefinitely.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Why should data lineage be enforced during ML data processing?",
+    "info": "Data Lineage ช่วยติดตามที่มาและการเปลี่ยนแปลงของข้อมูลที่นำไปใช้ใน ML Workflow ทำให้ตรวจสอบย้อนกลับและอธิบายกระบวนการเตรียมข้อมูลได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To automatically increase the number of model parameters.",
+        "correct": false
+      },
+      {
+        "text": "To maintain traceability of data sources and transformations used in the ML workflow.",
+        "correct": true
+      },
+      {
+        "text": "To prevent models from accessing training data.",
+        "correct": false
+      },
+      {
+        "text": "To replace encryption in the storage layer.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which risk should be addressed when training models using transfer learning?",
+    "info": "Transfer Learning นำ Model ที่ผ่านการฝึกมาก่อนมาใช้ต่อ จึงควรประเมินความเสี่ยงและตรวจสอบที่มา เงื่อนไขการใช้งาน และ License ของ Model ต้นทาง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The risk of scheduled scaling.",
+        "correct": false
+      },
+      {
+        "text": "The risk of losing CloudTrail logs.",
+        "correct": false
+      },
+      {
+        "text": "The risk associated with the source model, its provenance, or licensing.",
+        "correct": true
+      },
+      {
+        "text": "The risk of using a relational database.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which security measure protects communications between nodes in a distributed ML training cluster?",
+    "info": "การฝึก ML แบบ Distributed ต้องปกป้องการสื่อสารระหว่าง Nodes ใน Cluster เช่น การเข้ารหัสและควบคุมการเชื่อมต่อ เพื่อป้องกันการดักฟังหรือแก้ไขข้อมูล",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Disable network authentication between nodes.",
+        "correct": false
+      },
+      {
+        "text": "Allow every node to communicate over unrestricted public endpoints.",
+        "correct": false
+      },
+      {
+        "text": "Store model outputs without access controls.",
+        "correct": false
+      },
+      {
+        "text": "Secure inter-node cluster communications.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What is data poisoning in the context of machine learning?",
+    "info": "Data Poisoning คือการป้อนข้อมูลที่ถูกบิดเบือนหรือเป็นอันตรายเข้าไปในกระบวนการ ML ซึ่งอาจทำให้ Model เรียนรู้ผิดพลาดหรือให้ Prediction ที่ไม่ถูกต้อง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Introducing malicious or manipulated data that can corrupt training or affect model predictions.",
+        "correct": true
+      },
+      {
+        "text": "Increasing the number of servers used for training.",
+        "correct": false
+      },
+      {
+        "text": "Encrypting a dataset before storing it.",
+        "correct": false
+      },
+      {
+        "text": "Reducing model size to improve deployment speed.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which type of protection should be considered when deploying an ML model that accepts external inputs?",
+    "info": "เมื่อ Deploy Model ที่รับ Input จากภายนอก ควรป้องกัน Adversarial และ Malicious Activities เช่น การตรวจสอบ Input และป้องกันการโจมตีที่ทำให้ Prediction ผิดพลาด",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Allow all input values so the model can learn unexpected patterns.",
+        "correct": false
+      },
+      {
+        "text": "Protect the deployed solution against adversarial and malicious activities.",
+        "correct": true
+      },
+      {
+        "text": "Remove all monitoring after deployment.",
+        "correct": false
+      },
+      {
+        "text": "Store input data without validation or access logging.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which activity is important during the monitoring phase of an ML system?",
+    "info": "ช่วง Monitor ควรจำกัดการเข้าถึงเฉพาะผู้ใช้ที่ถูกต้องตามวัตถุประสงค์ และตรวจสอบ Human Interactions กับ Data เพื่อค้นหาพฤติกรรมที่ผิดปกติ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Allow unrestricted human access to all training data.",
+        "correct": false
+      },
+      {
+        "text": "Stop recording data access after the model is deployed.",
+        "correct": false
+      },
+      {
+        "text": "Restrict access to legitimate customers and monitor human interactions with data for anomalous activity.",
+        "correct": true
+      },
+      {
+        "text": "Remove all model logs to reduce storage costs.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which scaling approach increases the computing resources of a single instance?",
+    "info": "Vertical Scaling คือการเพิ่มทรัพยากรภายใน Instance เดิม เช่น CPU หรือ Memory เพื่อเพิ่มประสิทธิภาพของเครื่องนั้น",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Horizontal scaling",
+        "correct": false
+      },
+      {
+        "text": "Distributed scaling",
+        "correct": false
+      },
+      {
+        "text": "Scheduled scaling",
+        "correct": false
+      },
+      {
+        "text": "Vertical scaling",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which capability is associated with AWS Auto Scaling?",
+    "info": "AWS Auto Scaling ช่วยปรับ Capacity โดยอัตโนมัติ สามารถกำหนด Target Resource Utilization, Scaling Plans, ติดตาม Performance และใช้ Predictive Scaling",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Automatically adjusting capacity using scaling plans, target utilization, and predictive scaling.",
+        "correct": true
+      },
+      {
+        "text": "Recording user API actions for compliance auditing.",
+        "correct": false
+      },
+      {
+        "text": "Managing cryptographic keys for stored data.",
+        "correct": false
+      },
+      {
+        "text": "Defining access permissions for individual data fields.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which scaling methods are supported by AWS Application Auto Scaling?",
+    "info": "AWS Application Auto Scaling รองรับการ Scale แบบ Target Tracking, Step Scaling และ Scheduled Scaling ตามเงื่อนไขหรือกำหนดเวลาที่ระบุ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Manual scaling, database sharding, and key rotation.",
+        "correct": false
+      },
+      {
+        "text": "Target tracking scaling, step scaling, and scheduled scaling.",
+        "correct": true
+      },
+      {
+        "text": "Horizontal encryption, vertical encryption, and predictive encryption.",
+        "correct": false
+      },
+      {
+        "text": "Logging, monitoring, and audit scaling.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is a major advantage of designing pipeline components to scale independently?",
+    "info": "การออกแบบให้แต่ละ Component Scale แยกกันได้ช่วยให้เพิ่มหรือลด Capacity เฉพาะส่วนที่มีปัญหา ลดการใช้ทรัพยากรเกินจำเป็นและช่วยควบคุมต้นทุน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Every component must use the same instance size.",
+        "correct": false
+      },
+      {
+        "text": "The entire pipeline must scale whenever one component becomes busy.",
+        "correct": false
+      },
+      {
+        "text": "Capacity can be adjusted for the components that need it without unnecessarily scaling the whole pipeline.",
+        "correct": true
+      },
+      {
+        "text": "It removes the need to monitor workload metrics.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which problem is Infrastructure as Code intended to reduce compared with traditional infrastructure deployment?",
+    "info": "Traditional Deployment มักใช้ Manual Processes และ Scripts ที่ทำซ้ำยาก เกิด Human Error และขาด Version Control ทำให้ Deploy ไม่สม่ำเสมอ IaC ช่วยลดปัญหาเหล่านี้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "The need to define resources and configuration.",
+        "correct": false
+      },
+      {
+        "text": "The ability to create repeatable environments.",
+        "correct": false
+      },
+      {
+        "text": "The use of version control.",
+        "correct": false
+      },
+      {
+        "text": "Time-consuming manual tasks, repetitive steps, and inconsistent deployments.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which statement correctly compares declarative and imperative Infrastructure as Code approaches?",
+    "info": "Declarative ระบุว่าต้องการ Resource และ State แบบใดโดยไม่ระบุทุกขั้นตอน ส่วน Imperative ระบุวิธีดำเนินการแบบ Step-by-step เพื่อให้ได้ State ที่ต้องการ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Declarative defines the desired resources and state; imperative provides step-by-step instructions to reach that state.",
+        "correct": true
+      },
+      {
+        "text": "Declarative provides step-by-step commands; imperative defines only the final desired state.",
+        "correct": false
+      },
+      {
+        "text": "Both approaches require manual configuration and do not describe infrastructure in code.",
+        "correct": false
+      },
+      {
+        "text": "Declarative manages monitoring metrics; imperative manages encryption keys.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which CloudFormation template section specifies a transformation to apply during template processing?",
+    "info": "Transform เป็นส่วนของ CloudFormation Template ที่ใช้ระบุ Transformation ที่ต้องนำไปประมวลผลกับ Template",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Mappings",
+        "correct": false
+      },
+      {
+        "text": "Transform",
+        "correct": true
+      },
+      {
+        "text": "Outputs",
+        "correct": false
+      },
+      {
+        "text": "Description",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the primary role of AWS CloudFormation?",
+    "info": "AWS CloudFormation เป็น Managed Service สำหรับ Provisioning Infrastructure โดยสร้าง อัปเดต และลบ Resource ที่เกี่ยวข้องกันภายใน Stack",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To monitor CPU and memory utilization across AWS resources.",
+        "correct": false
+      },
+      {
+        "text": "To manage cryptographic keys and certificates.",
+        "correct": false
+      },
+      {
+        "text": "To automate the creation, updating, and deletion of related AWS resources as stacks.",
+        "correct": true
+      },
+      {
+        "text": "To record API calls made by users and services.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which CloudFormation template section allows users to provide input values when creating or updating a stack?",
+    "info": "Parameters ใช้รับค่า Input จากผู้ใช้หรือผู้สร้าง Stack เช่น ชื่อไฟล์หรือชนิด Instance ทำให้ Template เดิมนำไปใช้กับหลาย Environment ได้",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Resources",
+        "correct": false
+      },
+      {
+        "text": "Outputs",
+        "correct": false
+      },
+      {
+        "text": "Mappings",
+        "correct": false
+      },
+      {
+        "text": "Parameters",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "An organization must investigate a security incident. It needs to identify which role deleted a data pipeline resource and also determine whether CPU utilization increased before the incident. Which combination of services is most appropriate?",
+    "info": "CloudTrail ใช้ตรวจสอบว่า User หรือ Role ใดดำเนินการลบ Resource ส่วน CloudWatch ใช้ตรวจสอบ Metrics เช่น CPU Utilization และสถานะการทำงานของระบบ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "AWS KMS for the deletion event and IAM for CPU metrics.",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudTrail for the resource action and Amazon CloudWatch for performance metrics.",
+        "correct": true
+      },
+      {
+        "text": "Amazon CloudWatch for the identity audit and AWS KMS for CPU metrics.",
+        "correct": false
+      },
+      {
+        "text": "AWS CloudFormation for user activity and AWS IAM for historical resource metrics.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data pipeline stores confidential customer records and transfers them between an on-premises system and an AWS VPC. Which security design best protects the records throughout this workflow?",
+    "info": "ต้องป้องกันทั้ง Data at Rest และ Data in Transit โดยใช้ Encryption, Key/Certificate Management, Authentication ของ Network Communications และ Access Control พร้อม Audit การเข้าถึง",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Encrypt data only after it reaches the destination and allow unrestricted network access.",
+        "correct": false
+      },
+      {
+        "text": "Use MFA for administrators but leave stored data and network traffic unencrypted.",
+        "correct": false
+      },
+      {
+        "text": "Encrypt data at rest and in transit, manage keys and certificates securely, authenticate communications, and enforce access controls.",
+        "correct": true
+      },
+      {
+        "text": "Store the data in a private subnet and assume that encryption and access auditing are unnecessary.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data science team trains a model using customer information. The team wants to reduce exposure while preserving the ability to investigate how the training dataset was created. Which combination is most appropriate?",
+    "info": "ควรเก็บเฉพาะข้อมูลที่มี Business Need ปกป้อง Privacy ของข้อมูล Sensitive รักษา Data Lineage และใช้ Least Privilege เพื่อจำกัดการเข้าถึง",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Keep only business-relevant data, protect sensitive information, enforce data lineage, and restrict access using least privilege.",
+        "correct": true
+      },
+      {
+        "text": "Copy all customer records into the training environment and remove the source metadata.",
+        "correct": false
+      },
+      {
+        "text": "Allow every researcher to access the full dataset and delete all processing logs.",
+        "correct": false
+      },
+      {
+        "text": "Keep personal data indefinitely and rely only on model accuracy checks.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A deployed ML model receives external inputs. Attackers may craft inputs that cause incorrect predictions, while unauthorized users may try to access prediction data. Which response is most appropriate?",
+    "info": "ต้องป้องกันทั้ง Adversarial/Malicious Inputs ใน Deployed Code จำกัดการเข้าถึงเฉพาะผู้ใช้ที่ถูกต้อง และ Monitor Data Access เพื่อค้นหาความผิดปกติ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Focus only on encrypting the original training dataset.",
+        "correct": false
+      },
+      {
+        "text": "Disable logging to prevent attackers from learning about the model.",
+        "correct": false
+      },
+      {
+        "text": "Increase model training time and grant broad access to the endpoint.",
+        "correct": false
+      },
+      {
+        "text": "Protect the deployed code against adversarial inputs, restrict access to legitimate users, and monitor data access for anomalies.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A workload runs on one EC2 instance. Demand has increased steadily, and the application can distribute requests across multiple instances. Which scaling strategy is most suitable?",
+    "info": "เมื่อ Application สามารถกระจาย Request ไปยังหลาย Instance ได้ Horizontal Scaling เป็นทางเลือกที่เหมาะสม เพราะเพิ่มจำนวนเครื่องเพื่อเพิ่ม Capacity ของระบบ",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Vertical scaling only, because adding instances cannot increase capacity.",
+        "correct": false
+      },
+      {
+        "text": "Horizontal scaling by adding instances to increase capacity across the system.",
+        "correct": true
+      },
+      {
+        "text": "Scheduled scaling that changes encryption policies.",
+        "correct": false
+      },
+      {
+        "text": "Data replication without changing compute capacity.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A managed AWS service outside Amazon EC2 must automatically adjust its capacity based on utilization, specific thresholds, or a schedule. Which service should be selected?",
+    "info": "AWS Application Auto Scaling ออกแบบมาสำหรับ Scale Scalable Services และ Resources ของ AWS นอกเหนือจาก EC2 โดยรองรับ Target Tracking, Step และ Scheduled Scaling",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "AWS CloudTrail",
+        "correct": false
+      },
+      {
+        "text": "AWS Auto Scaling for EC2 instance groups only",
+        "correct": false
+      },
+      {
+        "text": "AWS Application Auto Scaling",
+        "correct": true
+      },
+      {
+        "text": "AWS KMS",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A Kinesis Data Streams workload must automatically increase or decrease capacity based on CloudWatch metrics. Which architecture best represents the scaling control flow?",
+    "info": "Flow การ Scale ใช้ CloudWatch Metrics ตรวจสอบและกระตุ้น Alarm จากนั้น SNS ส่งการแจ้งเตือนไปยัง Lambda Scaling Function เพื่อดำเนินการเพิ่มหรือลด Capacity ของ Kinesis Data Streams",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "CloudWatch metrics trigger alarms, an SNS topic invokes a Lambda scaling function, and the function adjusts the stream capacity.",
+        "correct": true
+      },
+      {
+        "text": "CloudTrail records an event, KMS encrypts the metric, and S3 directly changes the stream capacity.",
+        "correct": false
+      },
+      {
+        "text": "IAM detects CPU utilization, CloudFormation sends an email, and Athena resizes the stream.",
+        "correct": false
+      },
+      {
+        "text": "QuickSight monitors the stream, Redshift creates an alarm, and Glue changes the shard count.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A team wants a Kinesis Data Streams configuration that can automatically adjust capacity without maintaining a custom scaling controller. Which mode is the most appropriate choice?",
+    "info": "Kinesis Data Streams แบบ On-demand เป็นตัวเลือกที่รองรับการปรับ Capacity โดยอัตโนมัติและลดภาระการดูแล Scaling Controller เอง",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Provisioned mode with fixed capacity and no scaling policy.",
+        "correct": false
+      },
+      {
+        "text": "On-demand mode.",
+        "correct": true
+      },
+      {
+        "text": "A manually maintained CloudFormation stack for every incoming record.",
+        "correct": false
+      },
+      {
+        "text": "A scheduled IAM policy that changes access permissions.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A CloudFormation template must create an S3 bucket only when a parameter enables data storage, and it must return the bucket name after stack creation. Which template sections are most directly involved?",
+    "info": "Parameters รับค่าที่ใช้กำหนดเงื่อนไข, Conditions ตรวจสอบว่าควรสร้าง Resource หรือไม่, Resources ประกาศ S3 Bucket และ Outputs ส่งค่าชื่อ Bucket กลับหลังสร้าง Stack",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Description and Metadata",
+        "correct": false
+      },
+      {
+        "text": "Mappings and Transform",
+        "correct": false
+      },
+      {
+        "text": "Parameters, Conditions, Resources, and Outputs",
+        "correct": true
+      },
+      {
+        "text": "AWSTemplateFormatVersion and Description only",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A development team wants to define AWS infrastructure using Python classes, reusable components, and a command-line workflow for deploying stacks. Which approach best fits?",
+    "info": "AWS CDK รองรับการเขียน Infrastructure ด้วยภาษาอย่าง Python โดย App ประกอบด้วย Stack และ Construct ที่กำหนด AWS Resources ส่วน CDK Toolkit เป็น Command-line Tool สำหรับจัดการ App และ Stack",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use AWS CDK to define constructs within stacks and use the CDK Toolkit to work with the application and stacks.",
+        "correct": true
+      },
+      {
+        "text": "Use CloudTrail to generate Python infrastructure classes and deploy them as events.",
+        "correct": false
+      },
+      {
+        "text": "Use AWS KMS to compile Python files into CloudFormation resources.",
+        "correct": false
+      },
+      {
+        "text": "Use CloudWatch dashboards to create and version infrastructure definitions.",
+        "correct": false
+      }
+    ]
+  }
+]
