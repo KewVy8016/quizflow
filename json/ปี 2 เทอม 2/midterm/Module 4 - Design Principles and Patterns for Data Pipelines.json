@@ -1,0 +1,1152 @@
+[
+  {
+    "text": "How many pillars are included in the AWS Well-Architected Framework?",
+    "info": "AWS Well-Architected Framework ประกอบด้วย 6 Pillars ได้แก่ Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization และ Sustainability",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Four",
+        "correct": false
+      },
+      {
+        "text": "Five",
+        "correct": false
+      },
+      {
+        "text": "Six",
+        "correct": true
+      },
+      {
+        "text": "Seven",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which pillar focuses on protecting systems, data, and resources from security threats?",
+    "info": "Security มุ่งเน้นการปกป้องระบบ ข้อมูล และทรัพยากรจากภัยคุกคาม รวมถึงการควบคุมสิทธิ์และการรักษาความปลอดภัย",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Security",
+        "correct": true
+      },
+      {
+        "text": "Reliability",
+        "correct": false
+      },
+      {
+        "text": "Operational Excellence",
+        "correct": false
+      },
+      {
+        "text": "Cost Optimization",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main purpose of a Well-Architected Lens?",
+    "info": "Well-Architected Lens เป็นแนวทางเพิ่มเติมที่นำหลักการของ Well-Architected Framework ไปปรับใช้กับ Domain หรือ Workload เฉพาะด้าน",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To replace the six pillars with a separate architecture framework.",
+        "correct": false
+      },
+      {
+        "text": "To extend general design guidance to a specific technology or workload domain.",
+        "correct": true
+      },
+      {
+        "text": "To automatically select and deploy all AWS services.",
+        "correct": false
+      },
+      {
+        "text": "To measure only the monthly cost of a cloud workload.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which data store is designed to hold large amounts of data in different formats for multiple types of analysis?",
+    "info": "Data Lake รองรับการจัดเก็บข้อมูลปริมาณมากและหลากหลายรูปแบบ เช่น Structured, Semistructured และ Unstructured เพื่อให้ระบบหลายประเภทนำไปใช้ได้",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Relational database",
+        "correct": false
+      },
+      {
+        "text": "Hierarchical database",
+        "correct": false
+      },
+      {
+        "text": "Data lake",
+        "correct": true
+      },
+      {
+        "text": "Transactional cache",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is commonly used as the object storage foundation for a data lake?",
+    "info": "Amazon S3 เป็น Object Storage ที่ใช้เป็นพื้นฐานของ Data Lake ในสถาปัตยกรรมข้อมูลสมัยใหม่บน AWS",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon DynamoDB",
+        "correct": false
+      },
+      {
+        "text": "Amazon S3",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is primarily used as a cloud data warehouse for analytical workloads?",
+    "info": "Amazon Redshift เป็น Data Warehouse สำหรับจัดเก็บและวิเคราะห์ข้อมูลเชิงวิเคราะห์ โดยรองรับการ Query และงาน BI",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Amazon Redshift",
+        "correct": true
+      },
+      {
+        "text": "Amazon S3",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Streams",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service provides interactive SQL queries against data stored in Amazon S3?",
+    "info": "Amazon Athena เป็นบริการ Query ข้อมูลด้วย SQL แบบ Interactive โดยสามารถทำงานกับข้อมูลที่จัดเก็บใน Amazon S3 ได้",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Amazon SageMaker",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": true
+      },
+      {
+        "text": "AWS DataSync",
+        "correct": false
+      },
+      {
+        "text": "Amazon DynamoDB",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is used to create business intelligence dashboards and visualizations?",
+    "info": "Amazon QuickSight ใช้สร้าง Dashboard และ Visualization เพื่อให้ผู้ใช้เข้าถึง Insight และข้อมูลเชิงธุรกิจ",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": true
+      },
+      {
+        "text": "AWS Lake Formation",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service provides a managed environment for building, training, and deploying machine learning models?",
+    "info": "Amazon SageMaker เป็นบริการสำหรับพัฒนา ฝึก และนำ Machine Learning Models ไปใช้งาน",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What is the primary purpose of a streaming data pipeline?",
+    "info": "Streaming Data Pipeline รองรับข้อมูลที่เข้ามาอย่างต่อเนื่องและประมวลผลด้วยความหน่วงต่ำ เพื่อให้สามารถนำผลลัพธ์ไปใช้ได้อย่างรวดเร็ว",
+    "difficulty": "easy",
+    "answers": [
+      {
+        "text": "To process continuously arriving data and make results available with low latency.",
+        "correct": true
+      },
+      {
+        "text": "To collect data only at the end of each month.",
+        "correct": false
+      },
+      {
+        "text": "To convert every event into a static relational table before ingestion.",
+        "correct": false
+      },
+      {
+        "text": "To archive data without making it available for analysis.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which sequence best represents the evolution of application architectures?",
+    "info": "วิวัฒนาการของ Application Architecture เริ่มจาก Mainframe ต่อมาเป็น Client-Server, Internet 3-tier และพัฒนาไปสู่ Cloud-based Microservices",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Client-server, mainframe, cloud microservices, internet three-tier.",
+        "correct": false
+      },
+      {
+        "text": "Mainframe, client-server, internet three-tier, cloud-based microservices.",
+        "correct": true
+      },
+      {
+        "text": "Mainframe, internet three-tier, client-server, relational services.",
+        "correct": false
+      },
+      {
+        "text": "Cloud microservices, mainframe, client-server, internet three-tier.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Why did relational databases become insufficient for some modern data workloads?",
+    "info": "ข้อมูลจาก Internet มีความหลากหลายและความสัมพันธ์ซับซ้อนมากขึ้น ทำให้ Relational Schema ที่มีโครงสร้างค่อนข้างตายตัวไม่เหมาะกับทุกกรณี จึงเกิดการใช้งาน Nonrelational Databases และ Data Lakes",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "They cannot store any numeric values.",
+        "correct": false
+      },
+      {
+        "text": "They cannot support SQL queries.",
+        "correct": false
+      },
+      {
+        "text": "The increasing variety and complexity of data do not always fit well into rigid relational schemas.",
+        "correct": true
+      },
+      {
+        "text": "They are designed only for storing image and video files.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What problem led organizations to introduce data warehouses alongside application databases?",
+    "info": "Data Warehouse ถูกนำมาใช้รองรับงานวิเคราะห์แยกจาก Application Databases เนื่องจากการทำ Analytical Queries จำนวนมากอาจเพิ่มภาระให้ระบบธุรกรรม",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Application databases were being overburdened by analytical workloads.",
+        "correct": true
+      },
+      {
+        "text": "Application databases could not store customer names.",
+        "correct": false
+      },
+      {
+        "text": "Data warehouses were required to replace all transactional systems.",
+        "correct": false
+      },
+      {
+        "text": "Application databases could only store unstructured data.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the primary difference between OLTP and OLAP workloads?",
+    "info": "OLTP (Online Transaction Processing) เน้นธุรกรรมประจำวันที่เกิดขึ้นในระบบปฏิบัติการ ส่วน OLAP (Online Analytical Processing) เน้นการ Query และวิเคราะห์ข้อมูลจำนวนมาก",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "OLTP is for historical reporting, while OLAP is for individual transaction updates.",
+        "correct": false
+      },
+      {
+        "text": "OLTP handles operational transactions, while OLAP supports analytical queries and reporting.",
+        "correct": true
+      },
+      {
+        "text": "OLTP stores unstructured objects, while OLAP stores only images.",
+        "correct": false
+      },
+      {
+        "text": "OLTP is designed for machine learning, while OLAP is designed for streaming ingestion.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Why did data lakes become important for big data and AI/ML workloads?",
+    "info": "Data Lake รองรับข้อมูล Unstructured และ Semistructured ปริมาณมาก ซึ่งมีความสำคัญต่อ Big Data และ AI/ML workloads",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "They force all incoming data into a fixed relational schema.",
+        "correct": false
+      },
+      {
+        "text": "They are designed only for short-term transactional records.",
+        "correct": false
+      },
+      {
+        "text": "They remove the need for data governance and metadata.",
+        "correct": false
+      },
+      {
+        "text": "They can store large volumes of unstructured and semistructured data.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "What is the main benefit of using purpose-built cloud data stores?",
+    "info": "Purpose-built Data Stores ถูกออกแบบให้เหมาะกับชนิดข้อมูลและหน้าที่เฉพาะ เช่น Relational Database, Nonrelational Database, Data Warehouse หรือ Search Service",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Every workload can use one identical storage engine.",
+        "correct": false
+      },
+      {
+        "text": "They eliminate the need to consider data characteristics.",
+        "correct": false
+      },
+      {
+        "text": "Each data store can be selected to match a particular data type and workload function.",
+        "correct": true
+      },
+      {
+        "text": "They require all data to be converted into the same format.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which statement best describes the goal of a modern data architecture?",
+    "info": "Modern Data Architecture เชื่อมโยงแหล่งข้อมูลและบริการที่กระจายอยู่เข้าด้วยกัน โดยมี Data Lake เป็นศูนย์กลางและพยายามรักษา Single Source of Truth",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To combine distributed data sources and services while maintaining a unified view or single source of truth.",
+        "correct": true
+      },
+      {
+        "text": "To move every workload into one relational database.",
+        "correct": false
+      },
+      {
+        "text": "To prevent specialized services from accessing shared data.",
+        "correct": false
+      },
+      {
+        "text": "To replace all existing data stores with a single processing engine.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which set contains the key design considerations for a modern data architecture?",
+    "info": "องค์ประกอบสำคัญของ Modern Data Architecture ได้แก่ Scalable Data Lake, Components ที่มีประสิทธิภาพและคุ้มค่า, Seamless Data Movement และ Unified Governance",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Fixed schemas, manual movement, isolated governance, and maximum hardware ownership.",
+        "correct": false
+      },
+      {
+        "text": "A scalable data lake, performant and cost-effective components, seamless data movement, and unified governance.",
+        "correct": true
+      },
+      {
+        "text": "Single-purpose storage, manual processing, and independent access rules for each team.",
+        "correct": false
+      },
+      {
+        "text": "Maximum ingestion speed, unlimited storage, and no metadata management.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is most appropriate for relational database workloads in a modern data architecture?",
+    "info": "Amazon Aurora เป็น Relational Database Service ส่วน DynamoDB เหมาะกับ Nonrelational Database ขณะที่ EMR ใช้ Big Data Processing และ SageMaker ใช้ ML",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": false
+      },
+      {
+        "text": "Amazon DynamoDB",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "Amazon Aurora",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is designed for nonrelational database workloads?",
+    "info": "Amazon DynamoDB เป็น Nonrelational Database Service ที่ใช้จัดเก็บและเข้าถึงข้อมูลในรูปแบบที่ไม่ใช่ Relational Table",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "Amazon DynamoDB",
+        "correct": true
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is associated with large-scale big data processing?",
+    "info": "Amazon EMR ใช้สำหรับ Big Data Processing และรองรับ Framework สำหรับประมวลผลข้อมูลขนาดใหญ่",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon EMR",
+        "correct": true
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": false
+      },
+      {
+        "text": "AWS Lake Formation",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is used for log analytics and search-oriented workloads?",
+    "info": "Amazon OpenSearch Service เหมาะกับงาน Search และ Log Analytics ซึ่งเป็นหนึ่งใน Workloads ของ Modern Data Architecture",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon Aurora",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": true
+      },
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "AWS DataSync",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service can move data from SaaS applications into a data lake?",
+    "info": "Amazon AppFlow ใช้เชื่อมต่อและเคลื่อนย้ายข้อมูลจาก SaaS Applications ไปยังบริการปลายทาง เช่น Amazon S3",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "AWS DMS",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "AWS DataSync",
+        "correct": false
+      },
+      {
+        "text": "Amazon AppFlow",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is designed to migrate or replicate data from databases and other database sources?",
+    "info": "AWS Database Migration Service (DMS) ใช้ย้ายหรือทำ Replication ข้อมูลจากฐานข้อมูลต้นทางไปยังปลายทาง",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "AWS DMS",
+        "correct": true
+      },
+      {
+        "text": "Amazon AppFlow",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Analytics",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is appropriate for transferring files between on-premises file shares and AWS storage?",
+    "info": "AWS DataSync ใช้ถ่ายโอนข้อมูลระหว่างระบบจัดเก็บไฟล์ เช่น On-premises File Shares กับ AWS Storage",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon SageMaker",
+        "correct": false
+      },
+      {
+        "text": "AWS DataSync",
+        "correct": true
+      },
+      {
+        "text": "Amazon Redshift Spectrum",
+        "correct": false
+      },
+      {
+        "text": "AWS Lake Formation",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which pair of services is designed to ingest streaming data from sources such as websites, devices, and sensors?",
+    "info": "Kinesis Data Streams และ Kinesis Data Firehose เป็นบริการที่ใช้รับข้อมูล Streaming จากแหล่งต่าง ๆ เช่น Web, Devices, Sensors และ Social Media",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "AWS Glue and Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "AWS DMS and AWS DataSync",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Streams and Amazon Kinesis Data Firehose",
+        "correct": true
+      },
+      {
+        "text": "Amazon Athena and Amazon QuickSight",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the primary role of the ingestion layer in a modern data architecture?",
+    "info": "Ingestion Layer เลือก AWS Services ให้เหมาะกับลักษณะของ Data Sources และเชื่อมต่อข้อมูลเข้าสู่ Storage Layer",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To provide dashboards and predictive models to end users.",
+        "correct": false
+      },
+      {
+        "text": "To transform all raw data into BI reports.",
+        "correct": false
+      },
+      {
+        "text": "To define access permissions for every stored object.",
+        "correct": false
+      },
+      {
+        "text": "To select ingestion services that match source characteristics and integrate with storage.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service is used to maintain a metadata catalog that describes datasets and their schemas?",
+    "info": "AWS Glue Data Catalog จัดเก็บ Metadata เช่น Schema และรายละเอียดของ Dataset เพื่อให้ค้นพบและใช้งานข้อมูลได้สะดวกขึ้น",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "AWS Glue Data Catalog",
+        "correct": true
+      },
+      {
+        "text": "Amazon Kinesis Data Streams",
+        "correct": false
+      },
+      {
+        "text": "Amazon SageMaker",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the primary purpose of AWS Lake Formation in a data lake architecture?",
+    "info": "AWS Lake Formation ช่วยจัดการ Governance และควบคุมสิทธิ์การเข้าถึงข้อมูลใน Data Lake ให้เป็นระบบ",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To perform distributed Spark processing on large datasets.",
+        "correct": false
+      },
+      {
+        "text": "To help manage, secure, and govern access to data in a data lake.",
+        "correct": true
+      },
+      {
+        "text": "To create BI dashboards from relational tables.",
+        "correct": false
+      },
+      {
+        "text": "To migrate transactional databases to a different engine.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the role of AWS Glue crawlers?",
+    "info": "AWS Glue Crawlers ใช้สำรวจข้อมูลและอนุมาน Schema จากนั้นนำ Metadata ไปอัปเดตใน AWS Glue Data Catalog",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To execute interactive SQL queries against an S3 bucket.",
+        "correct": false
+      },
+      {
+        "text": "To stream events from IoT devices into a data lake.",
+        "correct": false
+      },
+      {
+        "text": "To discover data, infer its schema, and update the data catalog.",
+        "correct": true
+      },
+      {
+        "text": "To train machine learning models using curated data.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "How does Amazon Redshift Spectrum extend analytical access to a data lake?",
+    "info": "Amazon Redshift Spectrum ช่วยให้สามารถ Query ข้อมูลที่อยู่ใน Amazon S3 ได้โดยตรงจาก Redshift โดยใช้ Metadata จาก Catalog",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "It copies all S3 objects into a local cache before every query.",
+        "correct": false
+      },
+      {
+        "text": "It converts S3 objects into streaming events.",
+        "correct": false
+      },
+      {
+        "text": "It replaces the need for a data warehouse.",
+        "correct": false
+      },
+      {
+        "text": "It allows Redshift queries to access data stored directly in Amazon S3.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which sequence represents the progression of data zones from initial arrival to a refined state?",
+    "info": "Data Zones ใน Amazon S3 เรียงจาก Landing ที่รับข้อมูลเข้ามา, Raw, Trusted และ Curated ซึ่งเป็นข้อมูลที่ผ่านการปรับปรุงและพร้อมนำไปใช้งาน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Landing, raw, trusted, curated.",
+        "correct": true
+      },
+      {
+        "text": "Curated, trusted, raw, landing.",
+        "correct": false
+      },
+      {
+        "text": "Raw, landing, curated, trusted.",
+        "correct": false
+      },
+      {
+        "text": "Trusted, curated, landing, raw.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which processing action is associated with moving data from the landing zone toward the raw zone?",
+    "info": "ใน Data Zones การทำ Clean เกิดในช่วงต้นเพื่อจัดการข้อมูลที่รับเข้ามา ก่อนจัดเก็บในสถานะถัดไป",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Enrich and validate",
+        "correct": false
+      },
+      {
+        "text": "Clean",
+        "correct": true
+      },
+      {
+        "text": "Create BI dashboards",
+        "correct": false
+      },
+      {
+        "text": "Train a machine learning model",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which activity is most closely associated with preparing data in the curated zone?",
+    "info": "Curated Zone เป็นสถานะข้อมูลที่ผ่านการ Enrich และ Validate แล้ว จึงเหมาะสำหรับนำไปใช้ในการวิเคราะห์หรือ Consumption",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Receiving files without inspection.",
+        "correct": false
+      },
+      {
+        "text": "Capturing unprocessed events only.",
+        "correct": false
+      },
+      {
+        "text": "Enriching and validating data for downstream use.",
+        "correct": true
+      },
+      {
+        "text": "Deleting metadata from the catalog.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "What is the main responsibility of the processing layer?",
+    "info": "Processing Layer ทำหน้าที่ Transform ข้อมูลให้อยู่ในสถานะที่พร้อมใช้งาน โดยเลือกใช้ Components ให้เหมาะกับรูปแบบงาน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "To collect source files from external systems.",
+        "correct": false
+      },
+      {
+        "text": "To grant users permissions to browse dashboards.",
+        "correct": false
+      },
+      {
+        "text": "To store metadata without modifying data.",
+        "correct": false
+      },
+      {
+        "text": "To transform data into a state that can be consumed by downstream services.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which processing pattern uses Amazon Redshift for SQL-based ELT?",
+    "info": "SQL-based ELT ใช้ Amazon Redshift ในการประมวลผลหรือแปลงข้อมูลด้วย SQL หลังจากโหลดข้อมูลเข้าสู่ระบบแล้ว",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "SQL-based ELT",
+        "correct": true
+      },
+      {
+        "text": "Big data processing",
+        "correct": false
+      },
+      {
+        "text": "Near real-time ETL",
+        "correct": false
+      },
+      {
+        "text": "Streaming ingestion",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which services are associated with big data processing in a modern AWS data architecture?",
+    "info": "Big Data Processing ใช้บริการอย่าง Amazon EMR และ AWS Glue เพื่อประมวลผลข้อมูลขนาดใหญ่และทำ Transformation",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon Athena and Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "Amazon EMR and AWS Glue",
+        "correct": true
+      },
+      {
+        "text": "Amazon AppFlow and AWS DataSync",
+        "correct": false
+      },
+      {
+        "text": "Amazon OpenSearch Service and Amazon DynamoDB",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which service is designed for near real-time ETL and streaming analytics?",
+    "info": "Amazon Kinesis Data Analytics ใช้ประมวลผลข้อมูล Streaming และรองรับงาน Near Real-time ETL หรือ Analytics",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon Redshift",
+        "correct": false
+      },
+      {
+        "text": "AWS Lake Formation",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Analytics",
+        "correct": true
+      },
+      {
+        "text": "Amazon Aurora",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "Which AWS service provides interactive SQL access to data for consumers?",
+    "info": "Amazon Athena รองรับ Interactive SQL Queries ส่วน Amazon Redshift เป็น Data Warehouse ที่รองรับการ Query เชิงวิเคราะห์เช่นกัน",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon SageMaker",
+        "correct": false
+      },
+      {
+        "text": "Amazon QuickSight",
+        "correct": false
+      },
+      {
+        "text": "AWS DataSync",
+        "correct": false
+      },
+      {
+        "text": "Amazon Athena",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "Which service is most directly associated with business intelligence consumption?",
+    "info": "Amazon QuickSight เป็นเครื่องมือ Business Intelligence สำหรับสร้าง Dashboard และนำเสนอข้อมูลให้ผู้ใช้ในองค์กร",
+    "difficulty": "medium",
+    "answers": [
+      {
+        "text": "Amazon QuickSight",
+        "correct": true
+      },
+      {
+        "text": "Amazon EMR",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Streams",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company receives customer records from a SaaS CRM platform and wants to store them in Amazon S3 for later analysis. The data is transferred periodically rather than as a continuous event stream. Which service is the best fit?",
+    "info": "Amazon AppFlow เหมาะกับการเชื่อมต่อข้อมูลจาก SaaS Applications ไปยัง AWS เช่น Amazon S3 ส่วน Kinesis ใช้กับ Streaming, DMS กับ Database Migration/Replication และ DataSync กับ File Transfer",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Amazon Kinesis Data Streams, because all SaaS integrations must use streaming events.",
+        "correct": false
+      },
+      {
+        "text": "AWS DMS, because the CRM platform is necessarily a relational database.",
+        "correct": false
+      },
+      {
+        "text": "Amazon AppFlow, because it is designed to integrate SaaS application data with AWS services.",
+        "correct": true
+      },
+      {
+        "text": "Amazon DataSync, because SaaS records are always transferred as file shares.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data lake receives a large number of files from different sources. The team needs to discover schemas automatically, maintain searchable metadata, and apply centralized access controls. Which combination best meets these requirements?",
+    "info": "AWS Glue Crawlers ช่วยสำรวจข้อมูลและสร้าง Metadata ใน Data Catalog ส่วน Lake Formation ช่วยจัดการ Governance และสิทธิ์เข้าถึง Data Lake แบบรวมศูนย์",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Amazon Redshift, Amazon Athena, and Amazon QuickSight.",
+        "correct": false
+      },
+      {
+        "text": "Amazon Kinesis Data Streams, Amazon EMR, and Amazon SageMaker.",
+        "correct": false
+      },
+      {
+        "text": "Amazon AppFlow, AWS DataSync, and Amazon OpenSearch Service.",
+        "correct": false
+      },
+      {
+        "text": "AWS Glue Crawlers and Data Catalog, together with AWS Lake Formation.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A team stores raw data in Amazon S3 and wants analysts to query it without first loading the data into Amazon Redshift tables. The team already maintains schema metadata in the catalog. Which option best fits?",
+    "info": "Amazon Redshift Spectrum ใช้ Metadata จาก Catalog เพื่อให้ Redshift Query ข้อมูลใน Amazon S3 ได้โดยตรง โดยไม่ต้องโหลดข้อมูลทั้งหมดเข้า Redshift Tables ก่อน",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use Amazon Redshift Spectrum to query the S3 data directly.",
+        "correct": true
+      },
+      {
+        "text": "Use Amazon QuickSight to move the raw objects into a relational schema.",
+        "correct": false
+      },
+      {
+        "text": "Use AWS DataSync to convert S3 files into SQL tables.",
+        "correct": false
+      },
+      {
+        "text": "Use Amazon Kinesis Data Analytics to execute historical SQL queries on all stored objects.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "An organization needs to support three workloads: fast BI dashboards on highly structured data, large-scale AI/ML analysis on mixed data formats, and shared access to raw objects. Which storage design is most appropriate?",
+    "info": "Redshift เหมาะกับ Highly Structured Data และ Fast BI Dashboards ส่วน S3 ใช้เก็บ Objects ได้หลายชนิด ทั้ง Structured, Semistructured และ Unstructured เพื่อรองรับ Big Data และ AI/ML",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Store all data in Amazon Redshift because it is optimized for every file type and workload.",
+        "correct": false
+      },
+      {
+        "text": "Use Amazon Redshift for highly structured analytical data and Amazon S3 for structured, semistructured, and unstructured objects.",
+        "correct": true
+      },
+      {
+        "text": "Store all data in Amazon DynamoDB and use it as the only BI and object storage service.",
+        "correct": false
+      },
+      {
+        "text": "Use Amazon Athena as the primary storage service for all raw and curated records.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data engineering team must process data using three different patterns: SQL transformations after loading, distributed processing of very large datasets, and near real-time transformations of streaming events. Which mapping is correct?",
+    "info": "การจับคู่ที่ถูกต้องคือ Redshift สำหรับ SQL-based ELT, EMR หรือ Glue สำหรับ Big Data Processing และ Kinesis Data Analytics สำหรับ Near Real-time ETL",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "SQL-based ELT: Amazon EMR; Big data processing: Amazon Redshift; Near real-time ETL: AWS Glue Data Catalog.",
+        "correct": false
+      },
+      {
+        "text": "SQL-based ELT: Amazon Athena; Big data processing: Amazon QuickSight; Near real-time ETL: Amazon S3.",
+        "correct": false
+      },
+      {
+        "text": "SQL-based ELT: Amazon Redshift; Big data processing: Amazon EMR or AWS Glue; Near real-time ETL: Amazon Kinesis Data Analytics.",
+        "correct": true
+      },
+      {
+        "text": "SQL-based ELT: Amazon SageMaker; Big data processing: Amazon AppFlow; Near real-time ETL: Amazon Redshift Spectrum.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "An organization wants a complete streaming analytics workflow for events generated by AWS services. It needs to ingest events, temporarily retain the stream, process it, and send searchable results and downstream copies to storage systems. Which architecture best fits?",
+    "info": "Streaming Architecture ใช้ CloudWatch Events เป็นแหล่งกำเนิด Event, Kinesis Data Streams เป็น Stream Storage, Kinesis Data Analytics ประมวลผล และส่งผลลัพธ์ไปยัง OpenSearch หรือ Downstream Destinations เช่น S3 และ Redshift",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "AWS Glue Data Catalog → Amazon Redshift → Amazon QuickSight → AWS DataSync.",
+        "correct": false
+      },
+      {
+        "text": "Amazon S3 → Amazon Athena → AWS Lake Formation → Amazon Aurora.",
+        "correct": false
+      },
+      {
+        "text": "Amazon AppFlow → Amazon EMR → Amazon DynamoDB → AWS Glue Crawlers.",
+        "correct": false
+      },
+      {
+        "text": "CloudWatch Events → Kinesis Data Streams → Kinesis Data Analytics → OpenSearch Service, Amazon S3, or Amazon Redshift.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "text": "A team is selecting a service for each data source: SaaS applications, database systems, on-premises file shares, and continuous device events. Which mapping is most appropriate?",
+    "info": "บริการ Ingestion ที่เหมาะสมคือ AppFlow สำหรับ SaaS, DMS สำหรับ Database, DataSync สำหรับ File Shares และ Kinesis Data Streams/Firehose สำหรับ Continuous Events",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "SaaS: Amazon AppFlow; databases: AWS DMS; file shares: AWS DataSync; continuous events: Kinesis Data Streams or Firehose.",
+        "correct": true
+      },
+      {
+        "text": "SaaS: AWS DataSync; databases: Amazon AppFlow; file shares: Kinesis Data Analytics; continuous events: AWS DMS.",
+        "correct": false
+      },
+      {
+        "text": "SaaS: Amazon Redshift; databases: AWS Glue Data Catalog; file shares: Amazon Athena; continuous events: Amazon QuickSight.",
+        "correct": false
+      },
+      {
+        "text": "SaaS: Amazon SageMaker; databases: Amazon EMR; file shares: AWS Lake Formation; continuous events: Amazon Aurora.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "An analyst needs to combine six months of customer sales stored in Amazon Redshift with support-ticket JSON files from a SaaS system. The goal is to minimize extra data movement and simplify exploration. Which two actions are most appropriate?",
+    "info": "AppFlow เหมาะกับการนำข้อมูลจาก SaaS เข้าสู่ S3 และ Redshift Spectrum ช่วย Query รวมข้อมูลจาก Data Lake กับ Data Warehouse ได้ จึงลดการเคลื่อนย้ายข้อมูลที่ไม่จำเป็น",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use Kinesis Data Firehose to ingest the SaaS records and Amazon QuickSight to join the raw JSON directly with Redshift.",
+        "correct": false
+      },
+      {
+        "text": "Use Amazon AppFlow to ingest the SaaS data into Amazon S3, then use Amazon Redshift Spectrum to query data from the data lake and warehouse.",
+        "correct": true
+      },
+      {
+        "text": "Use AWS DataSync to ingest the SaaS data into Amazon Redshift, then use Amazon EMR to create a dashboard.",
+        "correct": false
+      },
+      {
+        "text": "Load the support tickets directly into Amazon SageMaker and use AWS Glue to replicate the sales warehouse.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A company wants to make data available to multiple teams while keeping data discovery, governance, and access control consistent. It also wants specialized analytics services to read and write data without duplicating the entire data estate. Which architecture principle is most appropriate?",
+    "info": "แนวทางที่เหมาะสมคือใช้ Centralized Data Lake ร่วมกับ Catalog และ Governance กลาง แล้วเชื่อมต่อ Purpose-built Stores และ Processing Services เพื่อให้หลายทีมใช้ข้อมูลร่วมกันโดยไม่ต้องทำสำเนาข้อมูลทั้งหมด",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Use one isolated database for each team and manually synchronize all records.",
+        "correct": false
+      },
+      {
+        "text": "Allow every analytics service to maintain its own independent copy of all source data.",
+        "correct": false
+      },
+      {
+        "text": "Use a centralized data lake with shared metadata and governance, while integrating purpose-built data stores and processing services.",
+        "correct": true
+      },
+      {
+        "text": "Move every dataset into a single table and disable access controls to simplify discovery.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "text": "A data platform must support three consumer groups: analysts running ad hoc SQL, business users exploring dashboards, and data scientists building predictive models. Which service mapping is correct?",
+    "info": "Consumption Layer รองรับผู้ใช้หลายกลุ่ม: Athena หรือ Redshift สำหรับ Interactive SQL, QuickSight สำหรับ Business Intelligence และ SageMaker สำหรับ Machine Learning",
+    "difficulty": "hard",
+    "answers": [
+      {
+        "text": "Athena or Redshift for interactive SQL, QuickSight for BI, and SageMaker for machine learning.",
+        "correct": true
+      },
+      {
+        "text": "SageMaker for interactive SQL, Athena for BI dashboards, and QuickSight for model training.",
+        "correct": false
+      },
+      {
+        "text": "QuickSight for interactive SQL, SageMaker for BI dashboards, and Redshift for model deployment.",
+        "correct": false
+      },
+      {
+        "text": "Glue for interactive SQL, OpenSearch for BI dashboards, and DataSync for model training.",
+        "correct": false
+      }
+    ]
+  }
+]
